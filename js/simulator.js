@@ -12,7 +12,12 @@
       duration: "0:45",
       filesize: "14.2 MB",
       badge: "No Watermark • 1080p 60fps",
-      actions: ["📥 Video (Clean)", "🎵 Audio Track (MP3)", "🖼️ Photos / Slides", "🎙️ Transcribe AI"]
+      actions: [
+        { label: "📥 Video (Clean)", action: "dl_clean" },
+        { label: "🎵 Audio Track (MP3)", action: "audio_mp3" },
+        { label: "🖼️ Photos / Slides", action: "photos" },
+        { label: "🎙️ Transcribe AI", action: "transcribe" }
+      ]
     },
     youtube: {
       type: "url",
@@ -22,7 +27,12 @@
       duration: "14:20",
       filesize: "482 MB (4K) / 24 MB (1080p)",
       badge: "YouTube 4K / 8K Master",
-      actions: ["📥 4K Ultra", "📥 1080p (Fast)", "🎵 MP3 320kbps", "📝 Subtitles / Text"]
+      actions: [
+        { label: "📥 4K Ultra", action: "dl_4k" },
+        { label: "📥 1080p (Fast)", action: "dl_1080" },
+        { label: "🎵 MP3 320kbps", action: "mp3_320" },
+        { label: "📝 Subtitles / Text", action: "subtitles" }
+      ]
     },
     insta: {
       type: "url",
@@ -32,7 +42,12 @@
       duration: "0:30",
       filesize: "9.8 MB",
       badge: "Instagram Reels • Full HD",
-      actions: ["📥 Download Video", "🎵 Audio Only", "🖼️ Cover Photo", "☁️ Save to Cloud"]
+      actions: [
+        { label: "📥 Download Video", action: "dl_video" },
+        { label: "🎵 Audio Only", action: "audio_only" },
+        { label: "🖼️ Cover Photo", action: "thumbnail" },
+        { label: "☁️ Save to Cloud", action: "cloud" }
+      ]
     },
     voice: {
       type: "audio",
@@ -41,8 +56,13 @@
       uploader: "Telegram Voice Message",
       duration: "0:48",
       filesize: "840 KB",
-      badge: "Groq Whisper Pro • 99.4% Accuracy",
-      actions: ["📝 Full Transcription", "📄 Export to PDF", "🎵 Convert to MP3", "🔣 Audio Hash"]
+      badge: "Groq Whisper Large-v3 • Cloud AI",
+      actions: [
+        { label: "📝 Full Transcription", action: "transcribe" },
+        { label: "🔄 Convert Audio", action: "convert_audio" },
+        { label: "🗜️ Compress Audio", action: "compress_audio" },
+        { label: "🔣 Audio Hash", action: "hash" }
+      ]
     },
     compress: {
       type: "compress",
@@ -51,8 +71,13 @@
       uploader: "Local Video File",
       duration: "1:15",
       filesize: "84.6 MB ➔ 12.8 MB (-85%)",
-      badge: "H.265 Two-Pass Lossless Pass",
-      actions: ["📥 Download Compressed", "🔄 Convert to WebM", "🗜️ ZIP Archive", "☁️ Pixeldrain 20GB"]
+      badge: "FFmpeg H.264 CRF • 3 Presets",
+      actions: [
+        { label: "🗜️ Compress (High/Med/Low)", action: "compress" },
+        { label: "🔄 Convert to WebM", action: "to_webm" },
+        { label: "🎵 Extract Audio", action: "extract_audio" },
+        { label: "☁️ Cloud Upload (>50MB)", action: "cloud" }
+      ]
     }
   };
 
@@ -94,16 +119,21 @@
           inputEl.value = "video_sample_84mb.mp4";
           runSimulation(PRESETS.compress);
         } else if (tabType === "convert") {
-          inputEl.value = "presentation_photos_batch.zip";
+          inputEl.value = "scanned_contract_page.jpg";
           runSimulation({
             type: "convert",
-            input: "batch_photos.zip",
-            title: "12 High-Res Images Batch",
-            uploader: "Multi-Image Document",
-            duration: "12 Pages",
-            filesize: "42.0 MB",
-            badge: "PDF / WebP / ZIP Matrix",
-            actions: ["📄 Convert to Single PDF", "🔄 Convert to WebP", "🗜️ Compress Images", "🔑 SHA-256 Hash"]
+            input: "scanned_contract_page.jpg",
+            title: "High-Res Photo / Document Scan",
+            uploader: "Image & PDF Studio",
+            duration: "Single Page",
+            filesize: "4.2 MB",
+            badge: "Pillow PDF / WebP / Resize",
+            actions: [
+              { label: "📄 Convert to PDF", action: "to_pdf" },
+              { label: "🔄 Convert to WebP", action: "to_webp" },
+              { label: "🗜️ Compress Image", action: "compress_img" },
+              { label: "🔑 SHA-256 Hash", action: "sha256" }
+            ]
           });
         } else {
           inputEl.value = PRESETS.tiktok.input;
@@ -131,7 +161,12 @@
           duration: "Auto-detected",
           filesize: "Optimal Stream",
           badge: "yt-dlp 1700+ Cluster Verified",
-          actions: ["📥 Download Best Quality", "🎵 Extract Audio (MP3)", "🗜️ Lossless Compress", "🎙️ Transcribe AI"]
+          actions: [
+            { label: "📥 Download Best Quality", action: "dl_best" },
+            { label: "🎵 Extract Audio (MP3)", action: "audio_mp3" },
+            { label: "📱 QR Code", action: "qr" },
+            { label: "🎙️ Transcribe AI", action: "transcribe" }
+          ]
         };
       }
       runSimulation(matched);
@@ -202,82 +237,189 @@
     }
 
     if (previewContainer) {
-      previewContainer.innerHTML = `
-        <div class="sim-card">
-          <div class="sim-card-header">
-            <div class="sim-media-type">
-              <span class="type-icon">${data.type === "audio" ? "🎙️" : data.type === "compress" ? "🗜️" : "🎬"}</span>
-              <span class="type-badge">${data.badge}</span>
-            </div>
-            <span class="sim-meta-time">⚡ 0.42s</span>
-          </div>
+      previewContainer.replaceChildren();
 
-          <div class="sim-card-body">
-            <h4 class="sim-media-title">${data.title}</h4>
-            <div class="sim-meta-row">
-              <span class="meta-item">👤 <strong>${data.uploader}</strong></span>
-              <span class="meta-item">⏱️ <strong>${data.duration}</strong></span>
-              <span class="meta-item">💾 <strong>${data.filesize}</strong></span>
-            </div>
+      const card = document.createElement("div");
+      card.className = "sim-card";
 
-            ${
-              data.type === "audio"
-                ? `<div class="sim-waveform-box">
-                    <div class="sim-wave-bars">
-                      ${Array.from({ length: 28 })
-                        .map(
-                          (_, i) =>
-                            `<span class="wave-bar" style="height: ${Math.max(
-                              15,
-                              Math.sin(i * 0.4) * 80 + Math.random() * 20
-                            )}%"></span>`
-                        )
-                        .join("")}
-                    </div>
-                    <p class="sim-transcription-preview">"Hey! Just confirming that all 1,700 extractors are active and Whisper AI transcription is running smoothly..."</p>
-                  </div>`
-                : `<div class="sim-preview-video-box">
-                    <div class="sim-mock-player">
-                      <div class="sim-play-pulse">▶</div>
-                      <div class="sim-tag-floating">NO WATERMARK</div>
-                    </div>
-                  </div>`
-            }
+      const header = document.createElement("div");
+      header.className = "sim-card-header";
 
-            <div class="sim-action-grid">
-              ${data.actions
-                .map(
-                  (act, idx) =>
-                    `<button class="sim-action-btn ${idx === 0 ? "primary" : ""}" onclick="ToolboxSimulator.handleActionClick('${act}')">
-                      ${act}
-                    </button>`
-                )
-                .join("")}
-            </div>
+      const mediaType = document.createElement("div");
+      mediaType.className = "sim-media-type";
 
-            <div class="sim-telegram-cta">
-              <a href="${typeof window.ToolboxGetBotUrl === 'function' ? window.ToolboxGetBotUrl('w_sim') : 'https://t.me/ToolBoxMultiBot?start=w_sim'}" target="_blank" class="sim-tg-btn" data-placement="w_sim">
-                <span>🚀 Execute in Telegram Bot</span>
-                <span class="tg-arrow">→</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      `;
+      const typeIcon = document.createElement("span");
+      typeIcon.className = "type-icon";
+      typeIcon.textContent = data.type === "audio" ? "🎙️" : data.type === "compress" ? "🗜️" : "🎬";
+
+      const typeBadge = document.createElement("span");
+      typeBadge.className = "type-badge";
+      typeBadge.textContent = String(data.badge || "");
+
+      mediaType.append(typeIcon, typeBadge);
+
+      const metaTime = document.createElement("span");
+      metaTime.className = "sim-meta-time";
+      metaTime.textContent = "⚡ 0.42s";
+
+      header.append(mediaType, metaTime);
+
+      const body = document.createElement("div");
+      body.className = "sim-card-body";
+
+      const titleEl = document.createElement("h4");
+      titleEl.className = "sim-media-title";
+      titleEl.textContent = String(data.title || "");
+
+      const metaRow = document.createElement("div");
+      metaRow.className = "sim-meta-row";
+      for (const [icon, val] of [
+        ["👤", data.uploader],
+        ["⏱️", data.duration],
+        ["💾", data.filesize]
+      ]) {
+        const item = document.createElement("span");
+        item.className = "meta-item";
+        item.append(document.createTextNode(`${icon} `));
+        const strong = document.createElement("strong");
+        strong.textContent = String(val || "");
+        item.append(strong);
+        metaRow.append(item);
+      }
+
+      body.append(titleEl, metaRow);
+
+      if (data.type === "audio") {
+        const waveBox = document.createElement("div");
+        waveBox.className = "sim-waveform-box";
+
+        const waveBars = document.createElement("div");
+        waveBars.className = "sim-wave-bars";
+        for (let i = 0; i < 28; i++) {
+          const bar = document.createElement("span");
+          bar.className = "wave-bar";
+          bar.style.height = `${Math.max(15, Math.sin(i * 0.4) * 80 + Math.random() * 20)}%`;
+          waveBars.append(bar);
+        }
+
+        const transcriptPreview = document.createElement("p");
+        transcriptPreview.className = "sim-transcription-preview";
+        transcriptPreview.textContent =
+          '"Hey! Just confirming that all 1,700 extractors are active and Whisper AI transcription is running smoothly..."';
+
+        waveBox.append(waveBars, transcriptPreview);
+        body.append(waveBox);
+      } else {
+        const videoBox = document.createElement("div");
+        videoBox.className = "sim-preview-video-box";
+
+        const mockPlayer = document.createElement("div");
+        mockPlayer.className = "sim-mock-player";
+
+        const playPulse = document.createElement("div");
+        playPulse.className = "sim-play-pulse";
+        playPulse.textContent = "▶";
+
+        const tagFloating = document.createElement("div");
+        tagFloating.className = "sim-tag-floating";
+        tagFloating.textContent = "NO WATERMARK";
+
+        mockPlayer.append(playPulse, tagFloating);
+        videoBox.append(mockPlayer);
+        body.append(videoBox);
+      }
+
+      const actionGrid = document.createElement("div");
+      actionGrid.className = "sim-action-grid";
+      (data.actions || []).forEach((act, idx) => {
+        const actionLabel = typeof act === "object" && act !== null ? String(act.label || "") : String(act);
+        const actionSlug = normalizeActionSlug(
+          typeof act === "object" && act !== null && act.action ? act.action : actionLabel
+        );
+        const btn = document.createElement("a");
+        btn.href = buildSimActionUrl(actionSlug);
+        btn.target = "_blank";
+        btn.rel = "noopener noreferrer";
+        btn.className = `sim-action-btn ${idx === 0 ? "primary" : ""}`;
+        btn.setAttribute("data-placement", `w_sim_${actionSlug}`);
+        btn.textContent = actionLabel;
+        btn.addEventListener("click", () => showActionToast(actionLabel));
+        actionGrid.append(btn);
+      });
+
+      const tgCta = document.createElement("div");
+      tgCta.className = "sim-telegram-cta";
+
+      const tgLink = document.createElement("a");
+      tgLink.href =
+        typeof window.ToolboxGetBotUrl === "function"
+          ? window.ToolboxGetBotUrl("w_sim")
+          : "https://t.me/ToolBoxMultiBot?start=w_sim";
+      tgLink.target = "_blank";
+      tgLink.rel = "noopener noreferrer";
+      tgLink.className = "sim-tg-btn";
+      tgLink.setAttribute("data-placement", "w_sim");
+
+      const linkLabel = document.createElement("span");
+      linkLabel.textContent = "🚀 Execute in Telegram Bot";
+      const linkArrow = document.createElement("span");
+      linkArrow.className = "tg-arrow";
+      linkArrow.textContent = "→";
+
+      tgLink.append(linkLabel, linkArrow);
+      tgCta.append(tgLink);
+
+      body.append(actionGrid, tgCta);
+      card.append(header, body);
+      previewContainer.append(card);
       previewContainer.classList.add("show");
     }
   }
 
-  function handleActionClick(actionName) {
+  function normalizeActionSlug(raw) {
+    return (
+      String(raw || "")
+        .toLowerCase()
+        .replace(/[^a-z0-9_]+/g, "_")
+        .replace(/^_+|_+$/g, "")
+        .slice(0, 32) || "run"
+    );
+  }
+
+  function buildSimActionUrl(actionSlug) {
+    const placement = `w_sim_${normalizeActionSlug(actionSlug)}`.slice(0, 64);
+    if (typeof window.ToolboxGetBotUrl === "function") {
+      return window.ToolboxGetBotUrl(placement);
+    }
+    return `https://t.me/ToolBoxMultiBot?start=${placement}`;
+  }
+
+  function showActionToast(actionName) {
     const toast = document.createElement("div");
     toast.className = "cyber-toast";
-    toast.innerHTML = `<span>⚡ Action selected: <strong>${actionName}</strong></span><br><small>Redirecting to @ToolBoxMultiBot in Telegram...</small>`;
+
+    const line1 = document.createElement("span");
+    line1.append(document.createTextNode("⚡ Action selected: "));
+    const strong = document.createElement("strong");
+    strong.textContent = String(actionName || "");
+    line1.append(strong);
+
+    const line2 = document.createElement("small");
+    line2.textContent = "Opening @ToolBoxMultiBot in Telegram...";
+
+    toast.append(line1, document.createElement("br"), line2);
     document.body.appendChild(toast);
     setTimeout(() => toast.classList.add("visible"), 10);
     setTimeout(() => {
       toast.classList.remove("visible");
       setTimeout(() => toast.remove(), 400);
     }, 2800);
+  }
+
+  function handleActionClick(actionName, actionSlug) {
+    const url = buildSimActionUrl(actionSlug || actionName);
+    showActionToast(actionName);
+    window.open(url, "_blank", "noopener,noreferrer");
   }
 
   window.ToolboxSimulator = {

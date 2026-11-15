@@ -3,7 +3,7 @@
  * Supports 10 languages: en, ru, uk, de, es, it, pt, id, vi, fa (RTL)
  */
 (function () {
-  const DEFAULT_LANG = "ru";
+  const DEFAULT_LANG = "en";
   const SUPPORTED_LANGS = [
     { code: "ru", name: "Русский", flag: "🇷🇺" },
     { code: "en", name: "English", flag: "🇬🇧" },
@@ -20,11 +20,24 @@
   let currentLang = DEFAULT_LANG;
 
   function detectLanguage() {
-    const saved = localStorage.getItem("toolbox_lang");
-    if (saved && window.TOOLBOX_LOCALES && window.TOOLBOX_LOCALES[saved]) {
-      return saved;
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const queryLang = (params.get("lang") || "").trim().toLowerCase();
+      if (queryLang && window.TOOLBOX_LOCALES && window.TOOLBOX_LOCALES[queryLang]) {
+        return queryLang;
+      }
+    } catch (_) {
+      // Ignore malformed query strings
     }
-    const browserLang = (navigator.language || navigator.userLanguage || "ru").split("-")[0].toLowerCase();
+    try {
+      const saved = localStorage.getItem("toolbox_lang");
+      if (saved && window.TOOLBOX_LOCALES && window.TOOLBOX_LOCALES[saved]) {
+        return saved;
+      }
+    } catch (_) {
+      // Ignore restricted storage access
+    }
+    const browserLang = (navigator.language || navigator.userLanguage || DEFAULT_LANG).split("-")[0].toLowerCase();
     if (window.TOOLBOX_LOCALES && window.TOOLBOX_LOCALES[browserLang]) {
       return browserLang;
     }
@@ -36,13 +49,32 @@
     return path.split(".").reduce((acc, part) => (acc && acc[part] !== undefined ? acc[part] : null), obj);
   }
 
-  function applyLanguage(langCode) {
+  function applyLanguage(langCode, syncUrl = false) {
     if (!window.TOOLBOX_LOCALES || !window.TOOLBOX_LOCALES[langCode]) {
       langCode = DEFAULT_LANG;
     }
 
     currentLang = langCode;
-    localStorage.setItem("toolbox_lang", langCode);
+    try {
+      localStorage.setItem("toolbox_lang", langCode);
+    } catch (_) {
+      // Ignore restricted storage access
+    }
+    if (
+      syncUrl &&
+      window.location &&
+      window.location.protocol !== "file:" &&
+      window.history &&
+      typeof window.history.replaceState === "function"
+    ) {
+      try {
+        const url = new URL(window.location.href);
+        url.searchParams.set("lang", langCode);
+        window.history.replaceState({}, "", url.toString());
+      } catch (_) {
+        // Ignore history API restrictions
+      }
+    }
     const locale = window.TOOLBOX_LOCALES[langCode];
 
     // Handle text direction (RTL for Persian)
@@ -122,7 +154,7 @@
         e.preventDefault();
         const selected = item.getAttribute("data-lang");
         if (selected) {
-          applyLanguage(selected);
+          applyLanguage(selected, true);
           const dropdown = document.querySelector(".lang-dropdown");
           if (dropdown) dropdown.classList.remove("open");
         }

@@ -5,23 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Toolbox — Telegram-бот для скачивания видео (TikTok, YouTube, Reels), Whisper AI транскрибации и сжатия медиа</title>
   <meta name="description" content="Скачивайте видео в 4K/8K без водяных знаков из TikTok, YouTube, Instagram Reels, переводите аудио в текст нейросетью Whisper AI и сжимайте файлы до 85% прямо в Telegram.">
-  <meta name="keywords" content="telegram bot, скачать тикток без водяного знака, скачать ютуб 4к, whisper ai транскрибация, сжатие видео telegram, конвертер медиа telegram stars, toolbox bot">
+  <meta name="keywords" content="telegram bot, скачать тикток без водяного знака, скачать ютуб 4к, whisper ai транскрибация, сжатие видео telegram, конвертер медиа, toolbox bot">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#08090a">
 
   <!-- Canonical & Alternate Hreflang -->
   <link rel="canonical" href="https://viacheslavchernyshov.github.io/toolbox/">
   <link rel="alternate" hreflang="x-default" href="https://viacheslavchernyshov.github.io/toolbox/">
-  <link rel="alternate" hreflang="ru" href="https://viacheslavchernyshov.github.io/toolbox/">
-  <link rel="alternate" hreflang="en" href="https://viacheslavchernyshov.github.io/toolbox/">
-  <link rel="alternate" hreflang="uk" href="https://viacheslavchernyshov.github.io/toolbox/">
-  <link rel="alternate" hreflang="de" href="https://viacheslavchernyshov.github.io/toolbox/">
-  <link rel="alternate" hreflang="es" href="https://viacheslavchernyshov.github.io/toolbox/">
-  <link rel="alternate" hreflang="it" href="https://viacheslavchernyshov.github.io/toolbox/">
-  <link rel="alternate" hreflang="pt" href="https://viacheslavchernyshov.github.io/toolbox/">
-  <link rel="alternate" hreflang="id" href="https://viacheslavchernyshov.github.io/toolbox/">
-  <link rel="alternate" hreflang="vi" href="https://viacheslavchernyshov.github.io/toolbox/">
-  <link rel="alternate" hreflang="fa" href="https://viacheslavchernyshov.github.io/toolbox/">
+  <link rel="alternate" hreflang="ru" href="https://viacheslavchernyshov.github.io/toolbox/?lang=ru">
+  <link rel="alternate" hreflang="en" href="https://viacheslavchernyshov.github.io/toolbox/?lang=en">
+  <link rel="alternate" hreflang="uk" href="https://viacheslavchernyshov.github.io/toolbox/?lang=uk">
+  <link rel="alternate" hreflang="de" href="https://viacheslavchernyshov.github.io/toolbox/?lang=de">
+  <link rel="alternate" hreflang="es" href="https://viacheslavchernyshov.github.io/toolbox/?lang=es">
+  <link rel="alternate" hreflang="it" href="https://viacheslavchernyshov.github.io/toolbox/?lang=it">
+  <link rel="alternate" hreflang="pt" href="https://viacheslavchernyshov.github.io/toolbox/?lang=pt">
+  <link rel="alternate" hreflang="id" href="https://viacheslavchernyshov.github.io/toolbox/?lang=id">
+  <link rel="alternate" hreflang="vi" href="https://viacheslavchernyshov.github.io/toolbox/?lang=vi">
+  <link rel="alternate" hreflang="fa" href="https://viacheslavchernyshov.github.io/toolbox/?lang=fa">
 
   <!-- OpenGraph (Facebook, Telegram, LinkedIn) -->
   <meta property="og:type" content="website">
@@ -30,11 +30,19 @@
   <meta property="og:description" content="Один бот для 1700+ сервисов: чистый TikTok без водяных знаков, YouTube 4K, Reels, Whisper AI транскрибация и сжатие до 85% без рекламы и вирусов.">
   <meta property="og:site_name" content="ToolboxBot">
   <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://viacheslavchernyshov.github.io/toolbox/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ToolboxBot — Free Telegram Media Downloader, Groq Whisper AI Transcription & FFmpeg Compression">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Toolbox — Professional Telegram Media Assistant">
-  <meta name="twitter:description" content="Download from 1,700+ sites in up to 8K, transcribe voice to text with Whisper AI, and compress files losslessly in Telegram.">
+  <meta name="twitter:description" content="Download from 1,700+ sites in up to 8K, transcribe voice to text with Whisper AI, and compress media efficiently in Telegram.">
+  <meta name="twitter:image" content="https://viacheslavchernyshov.github.io/toolbox/assets/og-image.png">
+  <meta name="twitter:image:alt" content="ToolboxBot — Free Telegram Media Downloader, Groq Whisper AI Transcription & FFmpeg Compression">
 
   <!-- JSON-LD Structured Data: SoftwareApplication & FAQPage -->
   <script type="application/ld+json">
@@ -55,14 +63,7 @@
             "priceCurrency": "USD",
             "description": "Complete free access to 4K/8K downloads, Whisper AI transcription, conversion, and compression for everyone"
           }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1280",
-          "bestRating": "5",
-          "worstRating": "1"
-        }
+        ]
       },
       {
         "@type": "FAQPage",
@@ -72,7 +73,7 @@
             "name": "Как бот обрабатывает мои файлы и ссылки?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Бот принимает контент через официальный Telegram Bot API, изолированно обрабатывает его во временных рабочих контейнерах (FFmpeg, yt-dlp, Whisper) и сразу после отправки результата вам безвозвратно удаляет временные файлы из памяти и диска."
+              "text": "Бот принимает контент через официальный Telegram Bot API, изолированно обрабатывает его во временных рабочих контейнерах (FFmpeg, yt-dlp, Groq Whisper) и сразу после отправки результата удаляет временные файлы из памяти и диска."
             }
           },
           {
@@ -88,15 +89,15 @@
             "name": "Что делать, если файл превышает лимит отправки Telegram?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Для файлов больше стандартного лимита бот автоматически генерирует прямую скоростную ссылку на защищенное облачное хранилище Pixeldrain (до 20 ГБ) или Litterbox (до 1 ГБ), откуда файл можно скачать в один клик."
+              "text": "Для файлов свыше лимита прямой отправки 50 МБ бот автоматически генерирует прямую ссылку на облачное хранилище Litterbox (до 1 ГБ) или Pixeldrain (до 20 ГБ), откуда файл можно скачать в один клик."
             }
           },
           {
             "@type": "Question",
-            "name": "Как оплатить Lite или PRO подписку?",
+            "name": "Бот действительно полностью бесплатный? Как его поддержать?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Оплата осуществляется прямо внутри Telegram официальной валютой Telegram Stars (XTR) через команду /buy. Это быстро, безопасно и не требует ввода данных банковской карты."
+              "text": "Да, Toolbox полностью бесплатен для всех пользователей без подписок и скрытых лимитов. Вы можете добровольно поддержать проект через команду /donate официальными Telegram Stars (XTR)."
             }
           }
         ]
@@ -386,7 +387,7 @@
               </tr>
               <tr>
                 <td><strong data-i18n="vs.f5_title">Умное сжатие файлов</strong></td>
-                <td class="col-tb"><span class="vs-check">✓</span> <span data-i18n="vs.f5_tb">Двухпроходное FFmpeg H.265 сжатие до -85%</span></td>
+                <td class="col-tb"><span class="vs-check">✓</span> <span data-i18n="vs.f5_tb">Оптимизированное FFmpeg H.264 сжатие до -85%</span></td>
                 <td class="col-web"><span class="vs-cross">✗</span> <span data-i18n="vs.f5_web">Либо нет, либо сильная потеря четкости</span></td>
               </tr>
               <tr>
@@ -450,7 +451,7 @@
             </div>
             <h3 class="bento-title" data-i18n="bento.c2_title">Нейросетевая транскрибация Whisper</h3>
             <p class="bento-desc" data-i18n="bento.c2_desc">
-              Преобразование голосовых сообщений, аудиозаписей, подкастов и видеороликов в структурированный текст со знаками препинания и таймкодами.
+              Преобразование голосовых сообщений, аудиозаписей, подкастов и видеороликов в структурированный текст со знаками препинания.
             </p>
           </div>
           <div class="bento-specs">
@@ -460,7 +461,7 @@
             </div>
             <div class="bento-spec-row">
               <span class="bento-spec-label" data-i18n="bento.c2_spec2">Движок</span>
-              <span class="bento-spec-val" data-i18n="bento.c2_spec2_v">Whisper Large-v3</span>
+              <span class="bento-spec-val" data-i18n="bento.c2_spec2_v">Groq Cloud (Whisper Large-v3)</span>
             </div>
           </div>
         </div>
@@ -480,22 +481,22 @@
           <div class="tech-tag" style="width: fit-content;">Photo + Audio Sync</div>
         </div>
 
-        <!-- Card 4: 4-Tier Smart Compression -->
+        <!-- Card 4: 3-Tier Smart Compression -->
         <div class="bento-card">
           <div>
             <div class="bento-top-row">
               <div class="bento-icon-box">🗜️</div>
-              <span class="tech-tag amber">FFMPEG H.265</span>
+              <span class="tech-tag amber">FFMPEG H.264</span>
             </div>
-            <h3 class="bento-title" data-i18n="bento.c4_title">4-уровневое умное сжатие</h3>
+            <h3 class="bento-title" data-i18n="bento.c4_title">3-уровневое умное сжатие</h3>
             <p class="bento-desc" data-i18n="bento.c4_desc">
-              Двухпроходное сжатие видео, аудио и изображений с четырьмя пресетами (High, Medium, Light, Max) для обхода лимитов Telegram.
+              Оптимизированное сжатие видео (H.264 CRF), аудио и изображений с тремя пресетами (High, Medium, Low) для комфортной отправки в Telegram.
             </p>
           </div>
           <div class="bento-specs">
             <div class="bento-spec-row">
               <span class="bento-spec-label">Пресеты</span>
-              <span class="bento-spec-val">High • Med • Low • Max</span>
+              <span class="bento-spec-val">High • Med • Low</span>
             </div>
           </div>
         </div>
@@ -509,7 +510,7 @@
             </div>
             <h3 class="bento-title" data-i18n="bento.c5_title">Конвертер форматов и PDF Studio</h3>
             <p class="bento-desc" data-i18n="bento.c5_desc">
-              Конвертация между MP4, MKV, AVI, WebM; MP3, WAV, OGG, FLAC; ресайз картинок и объединение фотографий в один многостраничный PDF.
+              Конвертация между MP4, MKV, AVI, WebM; MP3, WAV, OGG, FLAC; ресайз картинок, извлечение текста и преобразование фото и документов в PDF.
             </p>
           </div>
           <div class="tech-tag" style="width: fit-content;">Any-to-Any Matrix</div>
@@ -525,17 +526,17 @@
               </div>
               <h3 class="bento-title" data-i18n="bento.c6_title">Облачное хранилище до 20 ГБ и утилиты</h3>
               <p class="bento-desc" data-i18n="bento.c6_desc">
-                Автоматическая загрузка файлов больше 20 МБ на скоростные сервера Pixeldrain и Litterbox, генерация QR-кодов и расчет контрольных сумм MD5/SHA-256.
+                Автоматическая выгрузка результирующих файлов свыше 50 МБ на Litterbox (до 1 ГБ) и Pixeldrain (до 20 ГБ), генерация QR-кодов и расчет контрольных сумм MD5/SHA-256.
               </p>
             </div>
             <div class="bento-specs" style="align-self: center;">
               <div class="bento-spec-row">
-                <span class="bento-spec-label">Лимит Telegram Bot API</span>
-                <span class="bento-spec-val">20 MB (стандарт)</span>
+                <span class="bento-spec-label">Telegram Bot API (Вход / Выход)</span>
+                <span class="bento-spec-val">20 MB / 50 MB</span>
               </div>
               <div class="bento-spec-row">
                 <span class="bento-spec-label">Облачный шлюз Toolbox</span>
-                <span class="bento-spec-val" style="color: #34d399;">до 20,000 MB (20 GB)</span>
+                <span class="bento-spec-val" style="color: #34d399;">до 1 GB (Litterbox) • 20 GB (Pixeldrain)</span>
               </div>
               <div class="bento-spec-row">
                 <span class="bento-spec-label">Хеширование файлов</span>
@@ -631,21 +632,21 @@
                 </tr>
                 <tr>
                   <td><strong>Тяжелый видеофайл</strong></td>
-                  <td><span class="action-badge">🗜 Сжать</span> (High, Med, Low, Max)</td>
-                  <td><code>ffmpeg CRF pass</code></td>
+                  <td><span class="action-badge">🗜 Сжать</span> (High, Med, Low)</td>
+                  <td><code>ffmpeg libx264 CRF</code></td>
                   <td>Уменьшение размера файла до 85%</td>
                 </tr>
                 <tr>
                   <td><strong>Видео с речью</strong></td>
                   <td><span class="action-badge">🎙 Транскрипция</span></td>
-                  <td><code>Groq Whisper Pro</code></td>
-                  <td>Текстовая расшифровка с таймкодами</td>
+                  <td><code>Groq Whisper</code></td>
+                  <td>Текстовая расшифровка со знаками препинания</td>
                 </tr>
                 <tr>
-                  <td><strong>Видео > 20 МБ</strong></td>
+                  <td><strong>Видео > 50 МБ</strong></td>
                   <td><span class="action-badge">☁️ Загрузить на сервер</span></td>
-                  <td><code>Pixeldrain (20GB)</code></td>
-                  <td>Прямая ссылка на скачивание на высокой скорости</td>
+                  <td><code>Litterbox / Pixeldrain</code></td>
+                  <td>Прямая ссылка на скачивание (до 1 ГБ / 20 ГБ)</td>
                 </tr>
               </tbody>
             </table>
@@ -705,7 +706,7 @@
                   <td><strong>Изображения (PNG, JPG, WebP)</strong></td>
                   <td><span class="action-badge">📄 В PDF</span></td>
                   <td><code>Pillow (PIL)</code></td>
-                  <td>Объединение фото в один многостраничный PDF</td>
+                  <td>Конвертация изображения в PDF-документ</td>
                 </tr>
                 <tr>
                   <td><strong>Большая фотография</strong></td>
@@ -770,7 +771,7 @@
         <span class="section-label-linear" data-i18n="compression_section.badge">ИНТЕЛЛЕКТУАЛЬНОЕ СЖАТИЕ</span>
         <h2 class="section-title-linear" data-i18n="compression_section.title">Максимальная четкость при минимальном весе</h2>
         <p class="section-desc-linear" style="margin: 0 auto;" data-i18n="compression_section.desc">
-          Подвигайте интерактивный ползунок, чтобы сравнить исходный тяжелый ролик и результат двухпроходного сжатия Toolbox H.265.
+          Подвигайте интерактивный ползунок, чтобы сравнить исходный тяжелый ролик и результат сжатия Toolbox (FFmpeg H.264 CRF).
         </p>
       </div>
 
@@ -786,12 +787,12 @@
             </div>
           </div>
 
-          <!-- After Layer (Optimized H.265) -->
+          <!-- After Layer (Optimized H.264) -->
           <div class="compare-layer after" id="compare-after">
             <div class="compare-badge" data-i18n="compression_section.compressed_label">Toolbox сжатие: 12.8 МБ (-85%)</div>
             <div class="compare-visual-content">
               <div class="compare-visual-icon">⚡</div>
-              <div class="compare-visual-sub" style="color: #34d399;">ENCODED: H.265 CRF 23 OPTIMIZED</div>
+              <div class="compare-visual-sub" style="color: #34d399;">ENCODED: H.264 CRF 23 OPTIMIZED</div>
               <div style="font-size: 0.75rem; color: var(--text-muted); margin-top: 4px;">Zero Visible Artifacts • 100% Mobile Ready</div>
             </div>
           </div>
@@ -968,7 +969,7 @@
         </div>
 
         <!-- 12. Vimeo -->
-        <div class="platform-linear-card" data-name="vimeo" data-category="video" data-tags="vimeo high quality 4k 1080p pro">
+        <div class="platform-linear-card" data-name="vimeo" data-category="video" data-tags="vimeo high quality 4k 1080p original">
           <div class="platform-left">
             <div class="platform-icon-circle">🎬</div>
             <div>
@@ -1039,7 +1040,7 @@
             <li class="tier-feature-item highlight"><span class="tier-check">✓</span> <span data-i18n="tiers.donate_f2">Развитие открытого кода и новых фич</span></li>
             <li class="tier-feature-item highlight"><span class="tier-check">✓</span> <span data-i18n="tiers.donate_f3">Договор дарения (ст. 506 ГК РК)</span></li>
             <li class="tier-feature-item highlight"><span class="tier-check">✓</span> <span data-i18n="tiers.donate_f4">Никаких встречных обязательств</span></li>
-            <li class="tier-feature-item highlight"><span class="tier-check">✓</span> <span data-i18n="tiers.donate_f5">Благодарность сообщества в профиле</span></li>
+            <li class="tier-feature-item highlight"><span class="tier-check">✓</span> <span data-i18n="tiers.donate_f5">Поддержка 10 языков и регулярных обновлений</span></li>
           </ul>
           <a href="https://t.me/ToolBoxMultiBot?start=w_donate" target="_blank" rel="noopener noreferrer" class="btn-linear btn-linear-brand" style="width: 100%;" data-placement="w_donate" data-i18n="tiers.donate_cta">
             Поддержать донатом (/donate) ☕
@@ -1108,7 +1109,7 @@
           </div>
           <div class="faq-linear-body">
             <p data-i18n="faq.a4">
-              Транскрибация на базе нейросети Whisper распознает речь более чем на 100 языках мира, автоматически расставляет пунктуацию и формирует удобные абзацы с таймкодами.
+              Транскрибация на базе нейросети Groq Whisper распознает речь более чем на 100 языках мира, автоматически расставляет пунктуацию и формирует удобные структурированные абзацы.
             </p>
           </div>
         </div>
@@ -1173,7 +1174,7 @@
         <li><a href="privacy.html">Конфиденциальность (Privacy)</a></li>
         <li><a href="dmca.html">Правообладателям (DMCA)</a></li>
         <li><a href="donations.html">Донаты (Donations)</a></li>
-        <li><a href="https://github.com/ViacheslavChernyshov/Toolbox" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">GitHub</a></li>
+        <li><a href="https://github.com/ViacheslavChernyshov/ToolboxBot" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">GitHub</a></li>
         <li><a href="https://t.me/ToolBoxMultiBot?start=w_footer" target="_blank" rel="noopener noreferrer" data-placement="w_footer" data-i18n="footer.bot">Telegram Бот</a></li>
       </ul>
     </div>

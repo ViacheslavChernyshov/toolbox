@@ -201,14 +201,10 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     if (platformNote) {
-      if (visibleCount === 0) {
-        platformNote.textContent =
-          window.ToolboxI18n && window.ToolboxI18n.getTranslation("platforms.universal_note")
-            ? window.ToolboxI18n.getTranslation("platforms.universal_note")
-            : "+ еще 1690+ сайтов поддерживаются автоматически через yt-dlp";
-      } else {
-        platformNote.textContent = `+ еще 1690+ сайтов поддерживаются автоматически через ядро yt-dlp`;
-      }
+      const translatedNote =
+        window.ToolboxI18n && window.ToolboxI18n.getTranslation("platforms.universal_note");
+      platformNote.textContent =
+        translatedNote || "+ another 1,690+ sites supported automatically via yt-dlp core";
     }
   }
 
@@ -269,44 +265,39 @@ document.addEventListener("DOMContentLoaded", () => {
       const urlParams = new URLSearchParams(window.location.search);
       const utmSource = urlParams.get("utm_source");
       const utmCampaign = urlParams.get("utm_campaign") || urlParams.get("utm_medium");
-      
+
       if (utmSource) {
         sessionStorage.setItem("tb_utm_source", utmSource);
         if (utmCampaign) sessionStorage.setItem("tb_utm_campaign", utmCampaign);
       }
 
-      const updateBotLinks = () => {
+      window.ToolboxGetBotUrl = function (placement) {
         const savedSource = sessionStorage.getItem("tb_utm_source");
         const savedCampaign = sessionStorage.getItem("tb_utm_campaign");
+        const cleanPlacement = String(placement || "web")
+          .replace(/^w_/, "")
+          .replace(/[^a-zA-Z0-9_]/g, "");
 
+        if (savedSource) {
+          const cleanSrc = savedSource.replace(/[^a-zA-Z0-9_]/g, "").slice(0, 16) || "utm";
+          const cleanCmp = (savedCampaign || cleanPlacement || "web").replace(/[^a-zA-Z0-9_]/g, "").slice(0, 32) || "web";
+          const payload = `w_${cleanSrc}_${cleanCmp}`.slice(0, 64);
+          return `https://t.me/ToolBoxMultiBot?start=${payload}`;
+        }
+
+        const p = `w_${cleanPlacement || "web"}`.slice(0, 64);
+        return `https://t.me/ToolBoxMultiBot?start=${p}`;
+      };
+
+      const updateBotLinks = () => {
         document.querySelectorAll("a[href*='t.me/']").forEach((link) => {
-          const placement = link.getAttribute("data-placement") || "w_web";
-          if (savedSource) {
-            const cleanSrc = savedSource.replace(/[^a-zA-Z0-9]/g, "").slice(0, 16);
-            const cleanCmp = (savedCampaign || placement).replace(/[^a-zA-Z0-9]/g, "").slice(0, 24);
-            const base = link.href.split("?")[0];
-            link.href = `${base}?start=u_${cleanSrc}_${cleanCmp}`;
-          } else if (!link.href.includes("?start=")) {
-            const base = link.href.split("?")[0];
-            const p = placement.startsWith("w_") ? placement : `w_${placement}`;
-            link.href = `${base}?start=${p}`;
-          }
+          const rawStart = link.href.includes("?start=") ? link.href.split("?start=")[1].split("&")[0] : "";
+          const placement = link.getAttribute("data-placement") || rawStart || "w_web";
+          link.href = window.ToolboxGetBotUrl(placement);
         });
       };
 
       updateBotLinks();
-
-      window.ToolboxGetBotUrl = function (placement) {
-        const savedSource = sessionStorage.getItem("tb_utm_source");
-        const savedCampaign = sessionStorage.getItem("tb_utm_campaign");
-        if (savedSource) {
-          const cleanSrc = savedSource.replace(/[^a-zA-Z0-9]/g, "").slice(0, 16);
-          const cleanCmp = (savedCampaign || placement || "web").replace(/[^a-zA-Z0-9]/g, "").slice(0, 24);
-          return `https://t.me/ToolBoxMultiBot?start=u_${cleanSrc}_${cleanCmp}`;
-        }
-        const p = placement ? (placement.startsWith("w_") ? placement : `w_${placement}`) : "w_web";
-        return `https://t.me/ToolBoxMultiBot?start=${p}`;
-      };
     } catch (e) {
       console.warn("Traffic tracker init skipped:", e);
     }

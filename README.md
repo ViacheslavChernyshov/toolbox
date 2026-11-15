@@ -19,7 +19,7 @@ Official high-performance, multilingual showcase website for the **Toolbox** Tel
   - 🇻🇳 Tiếng Việt (`vi`)
   - 🇮🇷 فارسی (`fa` with full RTL layout support)
 - **Interactive Bot Simulator**: Test link extractions (TikTok no-watermark, YouTube 4K, Reels), Whisper AI voice notes, video compression, and format conversions in the browser.
-- **Interactive Before/After Compression Slider**: Visual split-view of two-pass H.265 compression efficiency.
+- **Interactive Before/After Compression Slider**: Visual split-view of FFmpeg H.264 (CRF) compression efficiency.
 - **1,700+ Supported Platforms Radar**: Filter by video, music, social, cloud, and live search.
 - **Blog & Changelog Feed**: Announce updates, new releases, and patches.
 - **Zero Build Dependencies**: Pure HTML5, Vanilla CSS3, and Modular Vanilla JS. Blazing fast (100/100 Lighthouse) and instantly deployable to **GitHub Pages**.
