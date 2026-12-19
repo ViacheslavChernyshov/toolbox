@@ -5,7 +5,6 @@ window.TOOLBOX_LOCALES.en = {
   dir: "ltr",
   nav: {
     capabilities: "Capabilities",
-    workflow: "How it Works",
     simulator: "Live Demo",
     comparison: "Why Toolbox",
     matrix: "Action Matrix",
@@ -47,9 +46,7 @@ window.TOOLBOX_LOCALES.en = {
     preset_voice: "Voice Memo (Whisper AI)",
     preset_compress: "Video Compression (-85%)",
     terminal_title: "PROCESSING TERMINAL",
-    btn_simulate: "Simulate Bot Action",
-    tg_bot_name: "Toolbox Bot",
-    tg_bot_status: "bot online"
+    btn_simulate: "Simulate Bot Action"
   },
   vs: {
     badge: "WHY CHOOSE US",
@@ -135,7 +132,6 @@ window.TOOLBOX_LOCALES.en = {
     filter_video: "Video",
     filter_social: "Social",
     filter_music: "Music & Audio",
-    matched_count: "Services found:",
     universal_note: "+ another 1,690+ sites supported automatically via yt-dlp core"
   },
   tiers: {

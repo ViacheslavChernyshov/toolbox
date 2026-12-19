@@ -5,7 +5,6 @@ window.TOOLBOX_LOCALES.uk = {
   "dir": "ltr",
   "nav": {
     "capabilities": "Можливості",
-    "workflow": "Як це працює",
     "simulator": "Демонстрація",
     "comparison": "Переваги",
     "matrix": "Матриця дій",
@@ -47,9 +46,7 @@ window.TOOLBOX_LOCALES.uk = {
     "preset_voice": "Голосове (Whisper AI)",
     "preset_compress": "Стиснення відео (-85%)",
     "terminal_title": "ТЕРМІНАЛ ОБРОБКИ",
-    "btn_simulate": "Запустити симуляцію",
-    "tg_bot_name": "Toolbox Bot",
-    "tg_bot_status": "бот онлайн"
+    "btn_simulate": "Запустити симуляцію"
   },
   "vs": {
     "badge": "ПЕРЕВАГИ",
@@ -135,7 +132,6 @@ window.TOOLBOX_LOCALES.uk = {
     "filter_video": "Відео",
     "filter_social": "Соцмережі",
     "filter_music": "Музика & Аудіо",
-    "matched_count": "Знайдено сервісів:",
     "universal_note": "+ ще 1690+ сайтів підтримуються автоматично через рушій yt-dlp"
   },
   "tiers": {

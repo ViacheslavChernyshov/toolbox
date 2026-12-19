@@ -5,7 +5,6 @@ window.TOOLBOX_LOCALES.es = {
   "dir": "ltr",
   "nav": {
     "capabilities": "Funciones",
-    "workflow": "Cómo Funciona",
     "simulator": "Demo en vivo",
     "comparison": "Ventajas",
     "matrix": "Matriz de Acciones",
@@ -47,9 +46,7 @@ window.TOOLBOX_LOCALES.es = {
     "preset_voice": "Nota de voz (Whisper AI)",
     "preset_compress": "Compresión de video (-85%)",
     "terminal_title": "TERMINAL DE PROCESAMIENTO",
-    "btn_simulate": "Simular acción del bot",
-    "tg_bot_name": "Toolbox Bot",
-    "tg_bot_status": "bot en línea"
+    "btn_simulate": "Simular acción del bot"
   },
   "vs": {
     "badge": "POR QUÉ ELEGIRNOS",
@@ -135,7 +132,6 @@ window.TOOLBOX_LOCALES.es = {
     "filter_video": "Video",
     "filter_social": "Redes sociales",
     "filter_music": "Música y audio",
-    "matched_count": "Servicios encontrados:",
     "universal_note": "+ otros 1.690+ sitios compatibles automáticamente mediante el núcleo yt-dlp"
   },
   "tiers": {

@@ -416,15 +416,8 @@
     }, 2800);
   }
 
-  function handleActionClick(actionName, actionSlug) {
-    const url = buildSimActionUrl(actionSlug || actionName);
-    showActionToast(actionName);
-    window.open(url, "_blank", "noopener,noreferrer");
-  }
-
   window.ToolboxSimulator = {
     init: initSimulator,
-    run: runSimulation,
-    handleActionClick: handleActionClick
+    run: runSimulation
   };
 })();

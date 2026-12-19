@@ -5,7 +5,6 @@ window.TOOLBOX_LOCALES.de = {
   "dir": "ltr",
   "nav": {
     "capabilities": "Funktionen",
-    "workflow": "Ablauf",
     "simulator": "Live-Demo",
     "comparison": "Warum Toolbox",
     "matrix": "Aktionsmatrix",
@@ -47,9 +46,7 @@ window.TOOLBOX_LOCALES.de = {
     "preset_voice": "Sprachnotiz (Whisper AI)",
     "preset_compress": "Videokomprimierung (-85%)",
     "terminal_title": "VERARBEITUNGSTERMINAL",
-    "btn_simulate": "Bot-Aktion simulieren",
-    "tg_bot_name": "Toolbox Bot",
-    "tg_bot_status": "Bot online"
+    "btn_simulate": "Bot-Aktion simulieren"
   },
   "vs": {
     "badge": "WARUM TOOLBOX",
@@ -135,7 +132,6 @@ window.TOOLBOX_LOCALES.de = {
     "filter_video": "Video",
     "filter_social": "Soziales",
     "filter_music": "Musik & Audio",
-    "matched_count": "Gefundene Dienste:",
     "universal_note": "+ weitere 1.690+ Websites werden automatisch über yt-dlp unterstützt"
   },
   "tiers": {

@@ -5,7 +5,6 @@ window.TOOLBOX_LOCALES.ru = {
   dir: "ltr",
   nav: {
     capabilities: "Возможности",
-    workflow: "Как это работает",
     simulator: "Демонстрация",
     comparison: "Преимущества",
     matrix: "Матрица действий",
@@ -47,9 +46,7 @@ window.TOOLBOX_LOCALES.ru = {
     preset_voice: "Голосовое (Whisper AI)",
     preset_compress: "Сжатие видео (-85%)",
     terminal_title: "ТЕРМИНАЛ ОБРАБОТКИ",
-    btn_simulate: "Запустить симуляцию",
-    tg_bot_name: "Toolbox Bot",
-    tg_bot_status: "бот онлайн"
+    btn_simulate: "Запустить симуляцию"
   },
   vs: {
     badge: "ПРЕИМУЩЕСТВА",
@@ -135,7 +132,6 @@ window.TOOLBOX_LOCALES.ru = {
     filter_video: "Видео",
     filter_social: "Соцсети",
     filter_music: "Музыка & Аудио",
-    matched_count: "Найдено сервисов:",
     universal_note: "+ еще 1690+ сайтов поддерживаются автоматически через движок yt-dlp"
   },
   tiers: {

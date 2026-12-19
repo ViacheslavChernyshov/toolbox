@@ -5,7 +5,6 @@ window.TOOLBOX_LOCALES.id = {
   "dir": "ltr",
   "nav": {
     "capabilities": "Kemampuan",
-    "workflow": "Cara Kerja",
     "simulator": "Demo Langsung",
     "comparison": "Keunggulan",
     "matrix": "Matriks Aksi",
@@ -47,9 +46,7 @@ window.TOOLBOX_LOCALES.id = {
     "preset_voice": "Pesan Suara (Whisper AI)",
     "preset_compress": "Kompresi Video (-85%)",
     "terminal_title": "TERMINAL PEMROSESAN",
-    "btn_simulate": "Simulasikan Aksi Bot",
-    "tg_bot_name": "Toolbox Bot",
-    "tg_bot_status": "bot aktif"
+    "btn_simulate": "Simulasikan Aksi Bot"
   },
   "vs": {
     "badge": "MENGAPA MEMILIH KAMI",
@@ -135,7 +132,6 @@ window.TOOLBOX_LOCALES.id = {
     "filter_video": "Video",
     "filter_social": "Sosial Media",
     "filter_music": "Musik & Audio",
-    "matched_count": "Layanan ditemukan:",
     "universal_note": "+ 1.690+ situs lainnya didukung otomatis melalui inti yt-dlp"
   },
   "tiers": {

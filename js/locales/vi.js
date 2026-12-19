@@ -5,7 +5,6 @@ window.TOOLBOX_LOCALES.vi = {
   "dir": "ltr",
   "nav": {
     "capabilities": "Tính Năng",
-    "workflow": "Quy Trình",
     "simulator": "Demo trực tiếp",
     "comparison": "Ưu điểm",
     "matrix": "Bảng Thao Tác",
@@ -47,9 +46,7 @@ window.TOOLBOX_LOCALES.vi = {
     "preset_voice": "Tin nhắn thoại (Whisper AI)",
     "preset_compress": "Nén video (-85%)",
     "terminal_title": "TERMINAL XỬ LÝ",
-    "btn_simulate": "Mô phỏng tác vụ bot",
-    "tg_bot_name": "Toolbox Bot",
-    "tg_bot_status": "bot đang trực tuyến"
+    "btn_simulate": "Mô phỏng tác vụ bot"
   },
   "vs": {
     "badge": "TẠI SAO CHỌN TOOLBOX",
@@ -135,7 +132,6 @@ window.TOOLBOX_LOCALES.vi = {
     "filter_video": "Video",
     "filter_social": "Mạng xã hội",
     "filter_music": "Nhạc & Âm thanh",
-    "matched_count": "Dịch vụ tìm thấy:",
     "universal_note": "+ hơn 1.690 trang web khác được hỗ trợ tự động qua nhân yt-dlp"
   },
   "tiers": {

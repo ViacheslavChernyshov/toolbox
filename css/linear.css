@@ -1396,11 +1396,6 @@
   border-color: var(--border-hover);
 }
 
-.tier-card.lite-card {
-  border-color: rgba(94, 106, 210, 0.4);
-  background: linear-gradient(180deg, rgba(94, 106, 210, 0.07) 0%, rgba(20, 21, 23, 0.95) 100%);
-}
-
 .tier-card.pro-card {
   border-color: rgba(245, 158, 11, 0.4);
   background: linear-gradient(180deg, rgba(245, 158, 11, 0.08) 0%, rgba(20, 21, 23, 0.95) 100%);

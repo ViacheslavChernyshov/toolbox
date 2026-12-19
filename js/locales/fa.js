@@ -5,7 +5,6 @@ window.TOOLBOX_LOCALES.fa = {
   "dir": "rtl",
   "nav": {
     "capabilities": "قابلیت‌ها",
-    "workflow": "نحوه کارکرد",
     "simulator": "دموی زنده",
     "comparison": "چرا Toolbox",
     "matrix": "ماتریس دستورات",
@@ -47,9 +46,7 @@ window.TOOLBOX_LOCALES.fa = {
     "preset_voice": "پیام صوتی (Whisper AI)",
     "preset_compress": "فشرده‌سازی ویدیو (-۸۵٪)",
     "terminal_title": "ترمینال پردازش",
-    "btn_simulate": "شبیه‌سازی عملکرد ربات",
-    "tg_bot_name": "Toolbox Bot",
-    "tg_bot_status": "ربات آنلاین است"
+    "btn_simulate": "شبیه‌سازی عملکرد ربات"
   },
   "vs": {
     "badge": "چرا ما",
@@ -135,7 +132,6 @@ window.TOOLBOX_LOCALES.fa = {
     "filter_video": "ویدیو",
     "filter_social": "شبکه‌های اجتماعی",
     "filter_music": "موسیقی و صدا",
-    "matched_count": "سرویس‌های یافت‌شده:",
     "universal_note": "+ بیش از ۱,۶۹۰ سایت دیگر به‌صورت خودکار با هسته yt-dlp پشتیبانی می‌شوند"
   },
   "tiers": {

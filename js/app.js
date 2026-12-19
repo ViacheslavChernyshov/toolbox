@@ -183,7 +183,6 @@ document.addEventListener("DOMContentLoaded", () => {
   let currentSearchQuery = "";
 
   function filterPlatforms() {
-    let visibleCount = 0;
     platformCards.forEach((card) => {
       const name = (card.getAttribute("data-name") || "").toLowerCase();
       const tags = (card.getAttribute("data-tags") || "").toLowerCase();
@@ -194,7 +193,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
       if (matchesSearch && matchesCategory) {
         card.classList.remove("hidden");
-        visibleCount++;
       } else {
         card.classList.add("hidden");
       }
