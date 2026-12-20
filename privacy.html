@@ -1,83 +1,64 @@
 <!DOCTYPE html>
-<html lang="ru" dir="ltr">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Политика конфиденциальности и Zero-Retention — ToolboxBot</title>
-  <meta name="description" content="Политика конфиденциальности Telegram-бота ToolboxBot: минимизация данных, Zero-Retention, соблюдение GDPR и законодательства РК.">
+  <title>Privacy Policy — ToolBox (@ToolBoxMultiBot)</title>
+  <meta name="description" content="Privacy Policy for ToolBox (@ToolBoxMultiBot): complete data inventory, exact retention schedule, GDPR/UK GDPR/CCPA/LGPD/KZ rights, self-service /delete_me.">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#08090a">
+  <link rel="canonical" href="https://viacheslavchernyshov.github.io/toolbox/privacy.html">
   <link rel="stylesheet" href="css/main.css">
   <link rel="stylesheet" href="css/linear.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%235e6ad2'><path d='M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z'/></svg>">
   <style>
-    .legal-container {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 120px 24px 80px 24px;
-    }
+    .legal-container { max-width: 880px; margin: 0 auto; padding: 112px 24px 80px; }
     .legal-card {
       background: var(--bg-card, rgba(255, 255, 255, 0.03));
       border: 1px solid var(--border-color, rgba(255, 255, 255, 0.08));
-      border-radius: 16px;
-      padding: 40px;
-      backdrop-filter: blur(12px);
+      border-radius: 16px; padding: 40px; backdrop-filter: blur(12px);
     }
-    .legal-card h1 {
-      font-size: 2.2rem;
-      margin-bottom: 8px;
-      color: #fff;
-    }
-    .legal-date {
-      color: var(--text-dim, #8a8f98);
-      font-size: 0.9rem;
-      margin-bottom: 32px;
-    }
+    .legal-card h1 { font-size: clamp(1.65rem, 3.2vw, 2.2rem); margin: 0 0 8px; color: #fff; }
+    .legal-date { color: var(--text-dim, #8a8f98); font-size: 0.9rem; margin-bottom: 28px; }
     .legal-card h2 {
-      font-size: 1.35rem;
-      margin-top: 36px;
-      margin-bottom: 16px;
-      color: #e2e8f0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      padding-bottom: 8px;
+      font-size: 1.28rem; margin: 32px 0 14px; color: #e2e8f0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08); padding-bottom: 8px;
     }
-    .legal-card p, .legal-card li {
-      color: var(--text-secondary, #cbd5e1);
-      line-height: 1.75;
-      font-size: 0.98rem;
+    .legal-card h3 { font-size: 1.05rem; margin: 20px 0 10px; color: #f1f5f9; }
+    .legal-card p, .legal-card li { color: var(--text-secondary, #cbd5e1); line-height: 1.75; font-size: 0.97rem; }
+    .legal-card ul, .legal-card ol { margin: 10px 0 18px 22px; }
+    .legal-card li { margin-bottom: 8px; }
+    .legal-card a { color: #828fff; }
+    .legal-table { width: 100%; border-collapse: collapse; margin: 16px 0 22px; font-size: 0.92rem; }
+    .legal-table th, .legal-table td {
+      border: 1px solid rgba(255, 255, 255, 0.1); padding: 10px 12px; text-align: left; vertical-align: top; color: #cbd5e1;
     }
-    .legal-card ul {
-      margin: 12px 0 20px 24px;
+    .legal-table th { background: rgba(255, 255, 255, 0.04); color: #f8fafc; }
+    .legal-badge {
+      display: inline-block; padding: 4px 12px; border-radius: 20px;
+      font-size: 0.84rem; font-weight: 600; margin-bottom: 14px;
+      background: rgba(94, 106, 210, 0.15); color: #828fff; border: 1px solid rgba(94, 106, 210, 0.35);
     }
-    .legal-card li {
-      margin-bottom: 8px;
+    .contact-box {
+      background: rgba(255, 255, 255, 0.04); border: 1px dashed rgba(255, 255, 255, 0.22);
+      border-radius: 12px; padding: 18px; margin: 18px 0;
     }
-    .badge-privacy {
-      display: inline-block;
-      background: rgba(94, 106, 210, 0.15);
-      color: #7d89ec;
-      border: 1px solid rgba(94, 106, 210, 0.3);
-      padding: 4px 12px;
-      border-radius: 20px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 16px;
+    .legal-topbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; margin-bottom: 22px;
     }
-    .legal-back-nav {
-      margin-bottom: 24px;
+    .legal-back-nav a { color: #828fff; text-decoration: none; font-weight: 500; }
+    .lang-toggle { display: inline-flex; gap: 6px; }
+    .lang-toggle button {
+      background: rgba(255, 255, 255, 0.05); color: #cbd5e1;
+      border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 8px;
+      padding: 6px 14px; font-size: 0.88rem; font-weight: 600; cursor: pointer;
     }
-    .legal-back-nav a {
-      color: #5e6ad2;
-      text-decoration: none;
-      font-weight: 500;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: color 0.2s;
+    .lang-toggle button.active {
+      background: #5e6ad2; color: #fff; border-color: #5e6ad2;
     }
-    .legal-back-nav a:hover {
-      color: #7d89ec;
-    }
+    .lang-panel[hidden] { display: none; }
+    @media (max-width: 640px) { .legal-card { padding: 24px 18px; } }
   </style>
 </head>
 <body>
@@ -87,69 +68,221 @@
     <div class="container linear-nav-inner">
       <a href="index.html" class="linear-brand">
         <div class="linear-brand-icon">⚡</div>
-        <span>Toolbox</span>
+        <span>ToolBox</span>
         <span class="linear-version-badge">Privacy</span>
       </a>
       <div class="linear-header-actions">
         <a href="https://t.me/ToolBoxMultiBot" target="_blank" rel="noopener noreferrer" class="btn-linear btn-linear-primary" style="padding: 0.5rem 1.2rem; font-size: 0.9rem;">
-          Открыть бота 🚀
+          Open @ToolBoxMultiBot
         </a>
       </div>
     </div>
   </header>
 
   <main class="legal-container">
-    <div class="legal-back-nav">
-      <a href="index.html">← Вернуться на главную страницу</a>
+    <div class="legal-topbar">
+      <div class="legal-back-nav">
+        <a href="index.html">&larr; Back to ToolBox / На главную</a>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Document language">
+        <button type="button" id="btn-lang-en" class="active">English</button>
+        <button type="button" id="btn-lang-ru">Русский</button>
+      </div>
     </div>
 
     <article class="legal-card">
-      <span class="badge-privacy">GDPR & KZ Law Compliant • Zero-Retention</span>
-      <h1>Политика конфиденциальности (Privacy Policy)</h1>
-      <p class="legal-date">Редакция от 18 сентября 2026 г. • Соответствует Закону РК «О персональных данных» № 94-V и GDPR</p>
+      <div id="panel-en" class="lang-panel" lang="en">
 
-      <p>Настоящая Политика определяет порядок сбора, обработки и защиты данных пользователей Telegram-бота <strong>ToolboxBot</strong> (далее — «Сервис»).</p>
+        <span class="legal-badge">GDPR &bull; UK GDPR &bull; CCPA/CPRA &bull; LGPD &bull; KZ Law</span>
+        <h1>Privacy Policy</h1>
+        <p class="legal-date">Last updated: December 20, 2026 &bull; Data Controller: Viacheslav Chernyshov (Independent Developer, Republic of Kazakhstan)</p>
 
-      <h2>1. Какие данные мы обрабатываем</h2>
-      <p>Сервис придерживается принципа строгой минимизации данных (*Privacy by Design*) и обрабатывает исключительно:</p>
-      <ul>
-        <li><strong>Технический ID Telegram</strong> (<code>telegram_id</code>) — для маршрутизации ответов;</li>
-        <li><strong>Публичный никнейм</strong> (<code>username</code>) и язык интерфейса;</li>
-        <li><strong>Технические идентификаторы задач</strong> (время запроса, тип конвертации).</li>
-      </ul>
-      <p><strong>Сервис НЕ собирает:</strong> паспортные данные, номера телефонов, геолокацию, данные банковских карт.</p>
+        <p>This Privacy Policy explains what data <strong>ToolBox</strong> (<code>@ToolBoxMultiBot</code>) and its companion website (<code>viacheslavchernyshov.github.io/toolbox/</code>) collect, how long each category is stored, which third-party processors are used, and how to delete your data at any time.</p>
 
-      <h2>2. Политика Zero-Retention (Нулевое хранение файлов)</h2>
-      <p>2.1. <strong>Все пользовательские медиафайлы (видео, аудио, фото, документы) удаляются немедленно</strong> после завершения их обработки и отправки пользователю.</p>
-      <p>2.2. Сервис не создаёт постоянных архивов содержимого отправляемых файлов; осиротевшие временные файлы очищаются автоматически (до 30 минут), а технические метаданные задач в базе (статус, тип, параметры восстановления очереди) удаляются через 7 дней.</p>
-      <p>2.3. При голосовой транскрипции через внешние AI-провайдеры (Groq Cloud Whisper API) аудиофрагмент передаётся в транзитном шифрованном потоке (TLS) исключительно для распознавания речи без постоянного хранения на серверах Сервиса.</p>
+        <h2>1. Complete Inventory of Processed Data</h2>
+        <p>We do <strong>not</strong> collect phone numbers, postal addresses, GPS location, government IDs, or payment card numbers.</p>
+        <ul>
+          <li><strong>Account &amp; Routing (<code>users</code>):</strong> Telegram numeric ID (<code>telegram_id</code>), public <code>@username</code> (if set), UI language (<code>lang</code>, <code>raw_locale</code>), block flag, registration timestamp, usage totals, and optional <code>/start</code> attribution fields (<code>referrer_id</code>, <code>utm_source</code>, <code>traffic_type</code>, <code>traffic_placement</code>).</li>
+          <li><strong>Task Queue (<code>tasks</code>):</strong> Task ID, <code>user_id</code>, action type, status, progress, timestamps, media duration, error string, temporary delivery URL (if &gt;50 MB), and queue recovery payload.</li>
+          <li><strong>Deferred Long-Audio Queue (<code>deferred_transcriptions</code>):</strong> Audio chunks on disk and intermediate transcript chunks (<code>partial_results</code>) exist strictly while processing; both audio files and <code>partial_results</code> are cleared immediately after delivery.</li>
+          <li><strong>24-Hour Delivery Cache (<code>media_cache</code>):</strong> Telegram <code>file_id</code> and media type cached for 24 hours to avoid duplicate downloads.</li>
+          <li><strong>Diagnostics &amp; Partner Metrics:</strong> Per-action logs (<code>usage_log</code>), extractor health records (<code>download_outcomes</code>), partner click events (<code>promo_clicks</code>), and anonymized daily counters (<code>ui_usage_daily</code>, <code>promo_daily_stats</code>).</li>
+          <li><strong>Support &amp; Copyright Tickets (<code>support_tickets</code>, <code>resolved_incidents</code>):</strong> Messages submitted via <code>/support</code> or <code>/dmca</code> and replies.</li>
+          <li><strong>Voluntary Donations (<code>payments</code>):</strong> <code>telegram_id</code>, Star amount (<code>XTR</code>), payload, Telegram charge ID (<code>tg_charge_id</code>), timestamp.</li>
+          <li><strong>Server Logs (<code>logs/</code>):</strong> Diagnostic logs filtered by <code>LogSanitizer</code> (tokens and API keys masked).</li>
+          <li><strong>Website (GitHub Pages):</strong> Standard GitHub Pages HTTP/IP logs under GitHub&rsquo;s privacy policy, plus <code>localStorage</code> key <code>toolbox_lang</code> for UI language only. No advertising cookies or third-party trackers.</li>
+        </ul>
 
-      <h2>3. Передача данных третьим лицам</h2>
-      <p>Сервис никогда не продаёт и не передаёт данные Пользователей коммерческим рекламодателям или аналитическим трекерам. Взаимодействие с внешними техническими сервисами происходит строго по команде Пользователя в минимально необходимом объёме:</p>
-      <ul>
-        <li><strong>Telegram Bot API</strong> — доставка сообщений и файлов (входящие файлы до 20 МБ, прямая отправка до 50 МБ);</li>
-        <li><strong>Groq Cloud (Whisper API)</strong> — транскрибация голоса, аудио и видео;</li>
-        <li><strong>Litterbox</strong> (до 1 ГБ, срок хранения 72 часа) и <strong>Pixeldrain</strong> (до 20 ГБ) — автоматическая выгрузка результирующих файлов свыше 50 МБ;</li>
-        <li><strong>tikwm.com</strong> — извлечение отдельных публикаций/слайдшоу TikTok;</li>
-        <li><strong>clck.ru / tinyurl.com</strong> — исключительно при запуске функции сокращения ссылки.</li>
-      </ul>
+        <h2>2. Exact Retention Schedule</h2>
+        <table class="legal-table">
+          <thead><tr><th>Category</th><th>Retention Period</th><th>Deletion Mechanism</th></tr></thead>
+          <tbody>
+            <tr><td>Working media files (<code>temp/</code>)</td><td>Immediate on delivery (orphans &le;30 min)</td><td>Immediate unlink + hourly cleanup</td></tr>
+            <tr><td>Deferred audio &amp; <code>partial_results</code></td><td>Cleared immediately on delivery; job row 7 days</td><td><code>cleanup_completed_job()</code> + hourly cleanup</td></tr>
+            <tr><td>Telegram <code>file_id</code> cache (<code>media_cache</code>)</td><td>24 hours</td><td>TTL filter on read + hourly cleanup</td></tr>
+            <tr><td>Task queue rows (<code>tasks</code>)</td><td>7 days</td><td>Hourly cleanup</td></tr>
+            <tr><td>Server logs (<code>bot_*.log</code> / <code>error_*.log</code>)</td><td>14 days / 30 days</td><td>Daily automatic rotation</td></tr>
+            <tr><td>Diagnostics &amp; clicks (<code>usage_log</code>, <code>download_outcomes</code>, <code>promo_clicks</code>)</td><td>90 days</td><td>Hourly retention cleanup</td></tr>
+            <tr><td>Closed support tickets &amp; incidents</td><td>180 days</td><td>Hourly retention cleanup</td></tr>
+            <tr><td>Anonymized daily counters</td><td>180 days (no personal IDs)</td><td>Hourly cleanup</td></tr>
+            <tr><td>User profile (<code>users</code>)</td><td>Until <code>/delete_me</code> or erasure request</td><td>Self-service <code>/delete_me</code> or email</td></tr>
+            <tr><td>Donation ledger (<code>payments</code>)</td><td>Minimal accounting/refund record</td><td>Retained under GDPR Art. 17(3)(b); profile PII scrubbed on erasure</td></tr>
+          </tbody>
+        </table>
 
-      <h2>4. Защита и удаление данных</h2>
-      <p>Любой Пользователь имеет право в любой момент запросить удаление своего аккаунта и технических данных из базы бота через команду <code>/support</code> (или <code>/feedback</code>) либо e-mail: <strong>abuse.toolboxbot@gmail.com</strong>.</p>
+        <h2>3. Legal Bases (GDPR Art. 6)</h2>
+        <ul>
+          <li><strong>Performance of requested service (Art. 6(1)(b)):</strong> Executing your bot commands, delivering outputs, and storing language preference.</li>
+          <li><strong>Legitimate interests (Art. 6(1)(f)):</strong> Anti-flood rate-limiting, SSRF security, ban-evasion prevention, extractor diagnostics, and aggregate partner/feature analytics.</li>
+          <li><strong>Legal obligation (Art. 6(1)(c)):</strong> Donation accounting/refund records, DMCA compliance, and lawful binding orders.</li>
+        </ul>
+
+        <h2>4. Third-Party Processors &amp; International Transfers</h2>
+        <p>We <strong>never sell</strong> personal data. Depending on your command, data may be transferred internationally (including to the USA and EEA) strictly to execute your request:</p>
+        <ul>
+          <li><strong>Telegram Bot API</strong> (message &amp; file transport: 20 MB in, 50 MB direct out);</li>
+          <li><strong>Groq Cloud (USA)</strong> (<code>whisper-large-v3</code> API over TLS when you request transcription);</li>
+          <li><strong>Litterbox</strong> (&le;1 GB / 72h) &amp; <strong>Pixeldrain</strong> (&le;20 GB) when output exceeds 50 MB &mdash; <em>note: generated URLs are public to anyone with the link; do not submit confidential files &gt;50 MB</em>;</li>
+          <li><strong>tikwm.com</strong> (auxiliary TikTok extractor), <strong>clck.ru / tinyurl.com</strong> (URL shortener when invoked), target media platforms, VPS host, and GitHub Pages.</li>
+        </ul>
+
+        <h2>5. Children&rsquo;s Privacy</h2>
+        <p>The Service is not intended for children under 13 (or under 16 in the EEA/UK without parental consent). Parents may email <code>chernyshov.viacheslav [at] gmail.com</code> <small>(replace <code>[at]</code> with <code>@</code>)</small> for immediate deletion.</p>
+
+        <h2>6. Your Privacy Rights Worldwide &amp; Instant Deletion</h2>
+        <ul>
+          <li><strong>EU/EEA (GDPR) &amp; UK GDPR:</strong> Rights of access, rectification, erasure, restriction, portability, objection, withdrawal of consent, and right to lodge a complaint with your local Data Protection Authority.</li>
+          <li><strong>California (CCPA/CPRA):</strong> We do not sell or share personal information for cross-context behavioral advertising. You have rights to know, delete, correct, and non-discrimination.</li>
+          <li><strong>Brazil (LGPD) &amp; Kazakhstan (Law No. 94-V):</strong> Rights to access, correction, deletion, and consent revocation.</li>
+        </ul>
+        <div class="contact-box">
+          <strong>Instant Self-Service Deletion:</strong> Send <code>/delete_me</code> inside <code>@ToolBoxMultiBot</code> and confirm.<br>
+          <em>(Blocked abuse accounts cannot self-delete to evade bans; minimal donation records are retained if applicable while profile PII is scrubbed.)</em><br><br>
+          <strong>Data Controller Contact:</strong> Viacheslav Chernyshov (Republic of Kazakhstan) &bull; Email: <code>chernyshov.viacheslav [at] gmail.com</code> <small>(replace <code>[at]</code> with <code>@</code>)</small> &bull; In-bot: <code>/support</code><br>
+          Requests are processed within <strong>30 days</strong>.
+        </div>
+
+      </div>
+      <div id="panel-ru" class="lang-panel" lang="ru" hidden>
+
+        <span class="legal-badge">GDPR &bull; UK GDPR &bull; CCPA/CPRA &bull; LGPD &bull; Закон РК № 94-V</span>
+        <h1>Политика конфиденциальности (Privacy Policy)</h1>
+        <p class="legal-date">Редакция от 20 декабря 2026 г. &bull; Оператор данных: Вячеслав Чернышов (независимый разработчик, Республика Казахстан)</p>
+
+        <p>Настоящая Политика объясняет, какие данные обрабатывают Telegram-бот <strong>ToolBox</strong> (<code>@ToolBoxMultiBot</code>) и сайт (<code>viacheslavchernyshov.github.io/toolbox/</code>), точные сроки их хранения, каких сторонних обработчиков мы задействуем и как удалить свои данные в любой момент.</p>
+
+        <h2>1. Полный перечень обрабатываемых данных</h2>
+        <p>Мы <strong>не собираем</strong> номера телефонов, паспортные данные, почтовые адреса, геолокацию и данные банковских карт.</p>
+        <ul>
+          <li><strong>Профиль и маршрутизация (<code>users</code>):</strong> цифровой ID Telegram (<code>telegram_id</code>), публичный <code>@username</code> (если задан), язык интерфейса (<code>lang</code>, <code>raw_locale</code>), статус блокировки, дата регистрации, счётчики объёма работы и параметры атрибуции <code>/start</code> (<code>referrer_id</code>, <code>utm_source</code>, <code>traffic_type</code>, <code>traffic_placement</code>).</li>
+          <li><strong>Очередь задач (<code>tasks</code>):</strong> ID задачи, <code>user_id</code>, тип действия, статус, прогресс, метки времени, длительность медиа, текст ошибки, ссылка временной выдачи (&gt;50 МБ) и служебный payload восстановления.</li>
+          <li><strong>Отложенная транскрибация длинных аудио (<code>deferred_transcriptions</code>):</strong> фрагменты аудио на диске и промежуточный текст (<code>partial_results</code>) хранятся строго до завершения задачи и <strong>очищаются сразу после доставки</strong> текста пользователю.</li>
+          <li><strong>Кратковременный кэш доставки (<code>media_cache</code>):</strong> Telegram <code>file_id</code> для URL-запросов, срок жизни строго <strong>24 часа</strong>.</li>
+          <li><strong>Диагностика и статистика партнёрских переходов:</strong> техлог операций (<code>usage_log</code>), диагностика загрузчиков (<code>download_outcomes</code>), учёт кликов по партнёрским/промо-кнопкам (<code>promo_clicks</code>) и обезличенные суточные счётчики (<code>ui_usage_daily</code>, <code>promo_daily_stats</code>).</li>
+          <li><strong>Поддержка и DMCA (<code>support_tickets</code>, <code>resolved_incidents</code>):</strong> сообщения через <code>/support</code> и <code>/dmca</code> и ответы администратора.</li>
+          <li><strong>Добровольные донаты (<code>payments</code>):</strong> <code>telegram_id</code>, сумма в Stars (<code>XTR</code>), payload, <code>tg_charge_id</code>, дата.</li>
+          <li><strong>Серверные логи (<code>logs/</code>):</strong> технические журналы с фильтрацией секретов через <code>LogSanitizer</code>.</li>
+          <li><strong>Веб-сайт (GitHub Pages):</strong> стандартные HTTP-логи GitHub и ключ <code>toolbox_lang</code> в <code>localStorage</code> для выбора языка. Рекламные cookies и сторонние трекеры на сайте отсутствуют.</li>
+        </ul>
+
+        <h2>2. Точные сроки хранения данных</h2>
+        <table class="legal-table">
+          <thead><tr><th>Категория данных</th><th>Срок хранения</th><th>Способ удаления</th></tr></thead>
+          <tbody>
+            <tr><td>Рабочие медиафайлы (<code>temp/</code>)</td><td>Сразу после отправки (осиротевшие &le;30 мин)</td><td>Удаление сразу + ежечасная очистка</td></tr>
+            <tr><td>Отложенное аудио и <code>partial_results</code></td><td>Очистка сразу после выдачи; запись задачи — 7 дней</td><td><code>cleanup_completed_job()</code> + ежечасная очистка</td></tr>
+            <tr><td>Кэш Telegram <code>file_id</code> (<code>media_cache</code>)</td><td>24 часа</td><td>TTL при чтении + ежечасная очистка</td></tr>
+            <tr><td>Записи очереди задач (<code>tasks</code>)</td><td>7 дней</td><td>Ежечасная очистка</td></tr>
+            <tr><td>Логи сервера (<code>bot_*.log</code> / <code>error_*.log</code>)</td><td>14 дней / 30 дней</td><td>Автоматическая ежедневная ротация</td></tr>
+            <tr><td>Диагностика и клики (<code>usage_log</code>, <code>download_outcomes</code>, <code>promo_clicks</code>)</td><td>90 дней</td><td>Ежечасная автоочистка</td></tr>
+            <tr><td>Закрытые тикеты и инциденты</td><td>180 дней</td><td>Ежечасная автоочистка</td></tr>
+            <tr><td>Обезличенные суточные счётчики</td><td>180 дней (без личных ID)</td><td>Ежечасная очистка</td></tr>
+            <tr><td>Профиль пользователя (<code>users</code>)</td><td>До команды <code>/delete_me</code> или запроса</td><td>Самостоятельно через <code>/delete_me</code> или email</td></tr>
+            <tr><td>Учёт донатов (<code>payments</code>)</td><td>Минимальный платёжный учёт</td><td>Хранится по GDPR ст. 17(3)(b); PII профиля стираются</td></tr>
+          </tbody>
+        </table>
+
+        <h2>3. Правовые основания обработки (GDPR ст. 6)</h2>
+        <ul>
+          <li><strong>Исполнение запрошенной функции (ст. 6(1)(b)):</strong> обработка ваших команд, доставка файлов и сохранение языка.</li>
+          <li><strong>Законный интерес (ст. 6(1)(f)):</strong> антифлуд, SSRF-защита, предотвращение обхода банов, диагностика сбоев и агрегированная аналитика.</li>
+          <li><strong>Юридическая обязанность (ст. 6(1)(c)):</strong> минимальный учёт платежей/возвратов, обработка DMCA-уведомлений и законные запросы органов.</li>
+        </ul>
+
+        <h2>4. Сторонние обработчики и трансграничная передача</h2>
+        <p>Мы <strong>никогда не продаём</strong> персональные данные. Для выполнения выбранной вами команды возможна трансграничная передача (включая США и ЕЭЗ) следующим сервисам:</p>
+        <ul>
+          <li><strong>Telegram Bot API</strong> (транспорт сообщений и файлов: до 20 МБ вход, до 50 МБ прямая отправка);</li>
+          <li><strong>Groq Cloud (США)</strong> (<code>whisper-large-v3</code> по TLS при запросе транскрибации);</li>
+          <li><strong>Litterbox</strong> (&le;1 ГБ / 72 ч) и <strong>Pixeldrain</strong> (&le;20 ГБ) для файлов &gt;50 МБ &mdash; <em>внимание: ссылки публично доступны любому, у кого есть URL; не загружайте конфиденциальные файлы тяжелее 50 МБ</em>;</li>
+          <li><strong>tikwm.com</strong> (извлечение части ссылок TikTok), <strong>clck.ru / tinyurl.com</strong> (сокращение ссылок), целевые медиа-сайты, VPS-хостинг и GitHub Pages.</li>
+        </ul>
+
+        <h2>5. Конфиденциальность детей</h2>
+        <p>Сервис не предназначен для детей младше 13 лет (либо 16 лет в ЕЭЗ/Великобритании без согласия родителей). Родители могут запросить немедленное удаление данных по email <code>chernyshov.viacheslav [at] gmail.com</code> <small>(замените <code>[at]</code> на <code>@</code>)</small>.</p>
+
+        <h2>6. Ваши права и мгновенное удаление данных</h2>
+        <ul>
+          <li><strong>ЕС/ЕЭЗ (GDPR) и UK GDPR:</strong> доступ, исправление, удаление, ограничение обработки, переносимость, возражение, отзыв согласия и право подать жалобу в местный надзорный орган по защите данных.</li>
+          <li><strong>Калифорния (CCPA/CPRA):</strong> мы не продаём и не передаём данные для поведенческой рекламы; действуют права на информацию, удаление, исправление и отсутствие дискриминации.</li>
+          <li><strong>Бразилия (LGPD) и Казахстан (Закон № 94-V):</strong> доступ, исправление, удаление и отзыв согласия.</li>
+        </ul>
+        <div class="contact-box">
+          <strong>Мгновенное самостоятельное удаление:</strong> отправьте команду <code>/delete_me</code> в <code>@ToolBoxMultiBot</code> и подтвердите действие.<br>
+          <em>(Заблокированные аккаунты нарушителей не могут обнулять бан через <code>/delete_me</code>; при наличии донатов сохраняется минимальный платёжный учёт, а PII профиля стираются.)</em><br><br>
+          <strong>Оператор данных:</strong> Вячеслав Чернышов (Республика Казахстан) &bull; Email: <code>chernyshov.viacheslav [at] gmail.com</code> <small>(замените <code>[at]</code> на <code>@</code>)</small> &bull; В боте: <code>/support</code><br>
+          Срок рассмотрения обращений — до <strong>30 дней</strong>.
+        </div>
+
+      </div>
     </article>
   </main>
 
   <footer class="linear-footer">
     <div class="container footer-inner-linear">
-      <div>© 2026 ToolboxBot. Лицензия MIT.</div>
+      <div>&copy; 2026 ToolBox (@ToolBoxMultiBot). Independent Software Service &middot; Republic of Kazakhstan.</div>
       <ul class="footer-nav-linear">
         <li><a href="terms.html">Terms</a></li>
         <li><a href="privacy.html">Privacy</a></li>
         <li><a href="dmca.html">DMCA</a></li>
         <li><a href="donations.html">Donations</a></li>
-        <li><a href="https://t.me/ToolBoxMultiBot">Telegram</a></li>
+        <li><a href="https://t.me/ToolBoxMultiBot" target="_blank" rel="noopener noreferrer">Telegram Bot</a></li>
       </ul>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var panelEn = document.getElementById("panel-en");
+      var panelRu = document.getElementById("panel-ru");
+      var btnEn = document.getElementById("btn-lang-en");
+      var btnRu = document.getElementById("btn-lang-ru");
+
+      function setLang(lang) {
+        var isRu = lang === "ru";
+        panelEn.hidden = isRu;
+        panelRu.hidden = !isRu;
+        btnEn.classList.toggle("active", !isRu);
+        btnRu.classList.toggle("active", isRu);
+        document.documentElement.lang = isRu ? "ru" : "en";
+      }
+
+      btnEn.addEventListener("click", function () { setLang("en"); });
+      btnRu.addEventListener("click", function () { setLang("ru"); });
+
+      var initial = "en";
+      try {
+        var q = new URLSearchParams(window.location.search).get("lang");
+        if (q === "ru" || q === "en") {
+          initial = q;
+        } else {
+          var saved = localStorage.getItem("toolbox_lang");
+          if (saved === "ru") initial = "ru";
+          else if (!saved && (navigator.language || "").toLowerCase().startsWith("ru")) initial = "ru";
+        }
+      } catch (_) {}
+      setLang(initial);
+    })();
+  </script>
 </body>
 </html>

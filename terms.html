@@ -1,83 +1,64 @@
 <!DOCTYPE html>
-<html lang="ru" dir="ltr">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Условия использования (Terms of Service) — ToolboxBot</title>
-  <meta name="description" content="Условия использования Telegram-бота ToolboxBot: статус сервиса, права, гарантии пользователей, отказ от ответственности.">
+  <title>Terms of Service — ToolBox (@ToolBoxMultiBot)</title>
+  <meta name="description" content="Terms of Service for ToolBox (@ToolBoxMultiBot): neutral utility status, user warranties, DRM prohibition, affiliate disclosure, AI disclaimer, and international legal terms.">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#08090a">
+  <link rel="canonical" href="https://viacheslavchernyshov.github.io/toolbox/terms.html">
   <link rel="stylesheet" href="css/main.css">
   <link rel="stylesheet" href="css/linear.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%235e6ad2'><path d='M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z'/></svg>">
   <style>
-    .legal-container {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 120px 24px 80px 24px;
-    }
+    .legal-container { max-width: 880px; margin: 0 auto; padding: 112px 24px 80px; }
     .legal-card {
       background: var(--bg-card, rgba(255, 255, 255, 0.03));
       border: 1px solid var(--border-color, rgba(255, 255, 255, 0.08));
-      border-radius: 16px;
-      padding: 40px;
-      backdrop-filter: blur(12px);
+      border-radius: 16px; padding: 40px; backdrop-filter: blur(12px);
     }
-    .legal-card h1 {
-      font-size: 2.2rem;
-      margin-bottom: 8px;
-      color: #fff;
-    }
-    .legal-date {
-      color: var(--text-dim, #8a8f98);
-      font-size: 0.9rem;
-      margin-bottom: 32px;
-    }
+    .legal-card h1 { font-size: clamp(1.65rem, 3.2vw, 2.2rem); margin: 0 0 8px; color: #fff; }
+    .legal-date { color: var(--text-dim, #8a8f98); font-size: 0.9rem; margin-bottom: 28px; }
     .legal-card h2 {
-      font-size: 1.35rem;
-      margin-top: 36px;
-      margin-bottom: 16px;
-      color: #e2e8f0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      padding-bottom: 8px;
+      font-size: 1.28rem; margin: 32px 0 14px; color: #e2e8f0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08); padding-bottom: 8px;
     }
-    .legal-card p, .legal-card li {
-      color: var(--text-secondary, #cbd5e1);
-      line-height: 1.75;
-      font-size: 0.98rem;
+    .legal-card h3 { font-size: 1.05rem; margin: 20px 0 10px; color: #f1f5f9; }
+    .legal-card p, .legal-card li { color: var(--text-secondary, #cbd5e1); line-height: 1.75; font-size: 0.97rem; }
+    .legal-card ul, .legal-card ol { margin: 10px 0 18px 22px; }
+    .legal-card li { margin-bottom: 8px; }
+    .legal-card a { color: #828fff; }
+    .legal-table { width: 100%; border-collapse: collapse; margin: 16px 0 22px; font-size: 0.92rem; }
+    .legal-table th, .legal-table td {
+      border: 1px solid rgba(255, 255, 255, 0.1); padding: 10px 12px; text-align: left; vertical-align: top; color: #cbd5e1;
     }
-    .legal-card ul {
-      margin: 12px 0 20px 24px;
+    .legal-table th { background: rgba(255, 255, 255, 0.04); color: #f8fafc; }
+    .legal-badge {
+      display: inline-block; padding: 4px 12px; border-radius: 20px;
+      font-size: 0.84rem; font-weight: 600; margin-bottom: 14px;
+      background: rgba(46, 213, 115, 0.15); color: #2ed573; border: 1px solid rgba(46, 213, 115, 0.3);
     }
-    .legal-card li {
-      margin-bottom: 8px;
+    .contact-box {
+      background: rgba(255, 255, 255, 0.04); border: 1px dashed rgba(255, 255, 255, 0.22);
+      border-radius: 12px; padding: 18px; margin: 18px 0;
     }
-    .badge-free {
-      display: inline-block;
-      background: rgba(46, 213, 115, 0.15);
-      color: #2ed573;
-      border: 1px solid rgba(46, 213, 115, 0.3);
-      padding: 4px 12px;
-      border-radius: 20px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 16px;
+    .legal-topbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; margin-bottom: 22px;
     }
-    .legal-back-nav {
-      margin-bottom: 24px;
+    .legal-back-nav a { color: #828fff; text-decoration: none; font-weight: 500; }
+    .lang-toggle { display: inline-flex; gap: 6px; }
+    .lang-toggle button {
+      background: rgba(255, 255, 255, 0.05); color: #cbd5e1;
+      border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 8px;
+      padding: 6px 14px; font-size: 0.88rem; font-weight: 600; cursor: pointer;
     }
-    .legal-back-nav a {
-      color: #5e6ad2;
-      text-decoration: none;
-      font-weight: 500;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: color 0.2s;
+    .lang-toggle button.active {
+      background: #5e6ad2; color: #fff; border-color: #5e6ad2;
     }
-    .legal-back-nav a:hover {
-      color: #7d89ec;
-    }
+    .lang-panel[hidden] { display: none; }
+    @media (max-width: 640px) { .legal-card { padding: 24px 18px; } }
   </style>
 </head>
 <body>
@@ -87,70 +68,191 @@
     <div class="container linear-nav-inner">
       <a href="index.html" class="linear-brand">
         <div class="linear-brand-icon">⚡</div>
-        <span>Toolbox</span>
-        <span class="linear-version-badge">Legal</span>
+        <span>ToolBox</span>
+        <span class="linear-version-badge">Terms</span>
       </a>
       <div class="linear-header-actions">
         <a href="https://t.me/ToolBoxMultiBot" target="_blank" rel="noopener noreferrer" class="btn-linear btn-linear-primary" style="padding: 0.5rem 1.2rem; font-size: 0.9rem;">
-          Открыть бота 🚀
+          Open @ToolBoxMultiBot
         </a>
       </div>
     </div>
   </header>
 
   <main class="legal-container">
-    <div class="legal-back-nav">
-      <a href="index.html">← Вернуться на главную страницу</a>
+    <div class="legal-topbar">
+      <div class="legal-back-nav">
+        <a href="index.html">&larr; Back to ToolBox / На главную</a>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Document language">
+        <button type="button" id="btn-lang-en" class="active">English</button>
+        <button type="button" id="btn-lang-ru">Русский</button>
+      </div>
     </div>
 
     <article class="legal-card">
-      <span class="badge-free">100% Free & Open-Source Utility</span>
-      <h1>Условия использования (Terms of Service)</h1>
-      <p class="legal-date">Редакция от 18 сентября 2026 г. • Применимо во всем мире и Республике Казахстан</p>
+      <div id="panel-en" class="lang-panel" lang="en">
 
-      <p>Настоящие Условия использования регулируют порядок использования Telegram-бота <strong>ToolboxBot</strong> (далее — «Сервис», «Бот»). Запуская бота (команда <code>/start</code>) или отправляя любые запросы, ссылки или файлы, вы выражаете полное согласие с данными Условиями.</p>
+        <span class="legal-badge">Global Terms of Service</span>
+        <h1>Terms of Service</h1>
+        <p class="legal-date">Last updated: December 20, 2026 &bull; Operator: Viacheslav Chernyshov (Independent Developer, Republic of Kazakhstan)</p>
 
-      <h2>1. Статус Сервиса и характер функционала</h2>
-      <p>1.1. <strong>ToolboxBot</strong> является автоматизированным, нейтральным техническим инструментом (клиентской утилитой / <em>user-agent</em>), предназначенным для обработки, конвертации, сжатия медиафайлов и извлечения данных исключительно по прямой инициативе и под контролем Пользователя.</p>
-      <p>1.2. Сервис является <strong>полностью бесплатным для всех пользователей</strong>. Сервис не взимает обязательную плату за доступ к функционалу, не продает цифровой контент и не осуществляет коммерческую эксплуатацию объектов авторского права.</p>
-      <p>1.3. Сервис не является файловым хранилищем, публичным каталогом или дистрибьютором мультимедийного контента и не ведет предварительную модерацию файлов.</p>
+        <p>These Terms of Service (&ldquo;Terms&rdquo;) govern your use of the <strong>ToolBox</strong> Telegram bot (<code>@ToolBoxMultiBot</code>) and its companion website (<code>viacheslavchernyshov.github.io/toolbox/</code>). By starting the bot (<code>/start</code>), sending links, commands, or files, or using the website, you agree to these Terms and our <a href="privacy.html">Privacy Policy</a>.</p>
 
-      <h2>2. Гарантии и ответственность Пользователя</h2>
-      <p>2.1. Пользователь гарантирует, что:</p>
-      <ul>
-        <li>Является законным автором или правообладателем обрабатываемых материалов;</li>
-        <li>Имеет письменное разрешение правообладателя на обработку контента;</li>
-        <li>Материал распространяется на условиях свободных лицензий (Creative Commons, Public Domain);</li>
-        <li>Обработка и сохранение копии осуществляется Пользователем исключительно <strong>в личных некоммерческих целях</strong> в рамках добросовестного использования (<em>Fair Use</em> / ст. 107 Кодекса США об авторском праве, <strong>статья 24 Закона Республики Казахстан «Об авторском праве и смежных правах»</strong>).</li>
-      </ul>
-      <p>2.2. Категорически запрещается использовать Сервис для обработки экстремистских материалов, порнографии, неправомерного сбора персональных данных третьих лиц или распространения вредоносного ПО.</p>
-      <p>2.3. Всю юридическую ответственность за выбор материалов для обработки в полном объеме несет Пользователь.</p>
+        <h2>1. Service Status &amp; No Affiliation</h2>
+        <p>1.1. <strong>Neutral Technical Utility:</strong> ToolBox operates solely as an automated client utility (<em>user-agent</em>) executing media downloads, conversions, compression, AI transcription, and utilities strictly upon your explicit command.</p>
+        <p>1.2. <strong>100% Free Core Features:</strong> All bot functions are free and unlimited with no paid tiers, subscriptions, or forced channel joins. Operational costs are supported by voluntary donations (<a href="donations.html">Donations Policy</a>) and clearly labeled third-party partner links (Section 5).</p>
+        <p>1.3. <strong>No Media Hosting or Catalog:</strong> ToolBox does not host a public archive, searchable media catalog, or distribution platform.</p>
+        <p>1.4. <strong>No Affiliation:</strong> ToolBox is an independent project and is <strong>not affiliated with, endorsed by, or sponsored by</strong> Telegram, YouTube, Google, TikTok, ByteDance, Instagram, Meta, VK, X, OpenAI, or Groq. All trademarks belong to their respective owners.</p>
 
-      <h2>3. Политика Zero-Retention (Нулевое хранение)</h2>
-      <p>3.1. Все обрабатываемые файлы сохраняются во временной директории исключительно на период выполнения запрошенной операции. Сразу после отправки результата Пользователю временные файлы безвозвратно удаляются.</p>
+        <h2>2. Age Requirement</h2>
+        <p>You must be at least <strong>13 years old</strong> (or <strong>16 years old</strong> in the EEA/UK where required by local data-protection law, or the applicable age of digital consent in your country) to use the Service. Minors confirm they have parental or guardian consent.</p>
 
-      <h2>4. Добровольные пожертвования (Донаты)</h2>
-      <p>4.1. Любые платежи в пользу Сервиса являются добровольными безвозмездными пожертвованиями (договор дарения по ст. 506 ГК РК) на покрытие серверных расходов и не предоставляют исключительных прав или функций.</p>
+        <h2>3. User Warranties &amp; Prohibited Conduct</h2>
+        <p>3.1. By submitting any URL or file, you warrant that you own the rights, hold authorization from the rights holder, rely on a permissive license (e.g., Creative Commons / Public Domain), or act strictly within lawful copyright exceptions, and that your use complies with local laws and applicable source platform terms.</p>
+        <p>3.2. You strictly agree <strong>NOT</strong> to:</p>
+        <ul>
+          <li>Infringe copyright, trademark, privacy, or other third-party rights;</li>
+          <li><strong>Circumvent or bypass any DRM, paywall, authentication barrier, geo-restriction, or technological protection measure</strong> (for any purpose, commercial or personal);</li>
+          <li>Process unlawful material (CSAM, non-consensual intimate content, terrorism, hate speech, harassment, or malware);</li>
+          <li>Collect or process third-party personal data unlawfully, or abuse/flood the Service infrastructure.</li>
+        </ul>
+        <p>3.3. You bear sole responsibility for the content you submit and how you use the output.</p>
 
-      <h2>5. Отказ от гарантий</h2>
-      <p>СЕРВИС ПРЕДОСТАВЛЯЕТСЯ «КАК ЕСТЬ» («AS IS»). АДМИНИСТРАЦИЯ НЕ НЕСЕТ ОТВЕТСТВЕННОСТИ ЗА ЛЮБЫЕ УБЫТКИ ИЛИ ПРЕТЕНЗИИ ТРЕТЬИХ ЛИЦ, ВОЗНИКШИЕ В СВЯЗИ С ИСПОЛЬЗОВАНИЕМ СЕРВИСА.</p>
+        <h2>4. Transient Processing, Cloud Links &amp; AI Disclaimer</h2>
+        <p>4.1. <strong>Transient Processing:</strong> Working files are removed after delivery; exact retention schedules are published in our <a href="privacy.html">Privacy Policy</a>.</p>
+        <p>4.2. <strong>Third-Party APIs:</strong> Depending on your command, the Service calls external providers (Telegram Bot API, Groq Cloud Whisper API, Litterbox, Pixeldrain, <code>tikwm.com</code>, <code>clck.ru</code>, <code>tinyurl.com</code>, GitHub Pages, and target media hosts) governed by their own terms.</p>
+        <p>4.3. <strong>Public Cloud Links (&gt;50 MB):</strong> Outputs over Telegram&rsquo;s 50 MB direct limit are uploaded to temporary public-by-URL storage (Litterbox &le;1 GB / 72h; Pixeldrain &le;20 GB). Anyone with the link can download the file until expiration. <strong>Do not submit confidential files over 50 MB.</strong></p>
+        <p>4.4. <strong>AI Transcription Disclaimer:</strong> Whisper AI outputs are probabilistic and may contain errors. Do not rely on them for legal, medical, financial, or safety-critical decisions without human review.</p>
 
-      <h2>6. Контакты и обращения правообладателей</h2>
-      <p>Жалобы и вопросы принимаются в соответствии с <a href="dmca.html" style="color: #5e6ad2;">Политикой DMCA</a> по адресу: <strong>abuse.toolboxbot@gmail.com</strong>.</p>
+        <h2>5. Affiliate &amp; Partner Links Disclosure</h2>
+        <p>5.1. Delivery messages may include clearly labeled <strong>partner / affiliate links</strong> (<code>Partner</code>). The Operator may receive a referral commission if you sign up on a partner site.</p>
+        <p>5.2. <strong>No Financial or Investment Advice:</strong> Partner links are informational only and are not an endorsement, financial/investment advice, or guarantee of earnings, rewards, or payouts.</p>
+        <p>5.3. <strong>Jurisdictional Notice:</strong> Partner offers involving digital rewards or bandwidth-sharing apps are not directed at residents of jurisdictions where their promotion is restricted by law (including regulated crypto-asset promotion rules in the UK or EEA). Verify legality in your country before participating.</p>
+
+        <h2>6. Voluntary Donations</h2>
+        <p>Voluntary donations via <code>/donate</code> (Telegram Stars) grant no exclusive features or queue priority and are not tax-deductible. See our <a href="donations.html">Voluntary Donations Policy</a>.</p>
+
+        <h2>7. Warranties, Liability Cap &amp; Indemnification</h2>
+        <p>7.1. <strong>AS IS:</strong> THE SERVICE IS PROVIDED &ldquo;AS IS&rdquo; AND &ldquo;AS AVAILABLE&rdquo; WITHOUT WARRANTIES OF ANY KIND.</p>
+        <p>7.2. <strong>Limitation of Liability:</strong> To the maximum extent permitted by law, the Operator is not liable for indirect, incidental, special, consequential, or punitive damages or loss of data. Aggregate liability shall not exceed the greater of USD 0 or the voluntary donations you sent in the preceding 12 months. Nothing herein excludes liability for intent, gross negligence, fraud, or mandatory consumer rights (including in the EEA/UK).</p>
+        <p>7.3. <strong>Indemnification:</strong> To the extent permitted by law, you agree to indemnify the Operator against third-party claims and reasonable legal costs resulting from your breach of these Terms or third-party rights.</p>
+
+        <h2>8. Enforcement, Changes, Severability &amp; Governing Law</h2>
+        <p>8.1. The Operator may modify or discontinue features, block URLs/domains under our <a href="dmca.html">DMCA Policy</a>, or permanently ban violating accounts (including Repeat Infringers).</p>
+        <p>8.2. If any clause is unenforceable in a jurisdiction, the remaining clauses stay in effect. The Operator is not liable for force majeure or third-party API outages.</p>
+        <p>8.3. Governed by the laws of the <strong>Republic of Kazakhstan</strong>, without prejudice to mandatory consumer and privacy protections in your country of residence.</p>
+        <div class="contact-box">
+          <strong>Operator &amp; Legal Contact:</strong> Viacheslav Chernyshov (Independent Developer, Republic of Kazakhstan)<br>
+          Email: <code>chernyshov.viacheslav [at] gmail.com</code> <small>(replace <code>[at]</code> with <code>@</code>)</small> &bull; In-bot: <code>/support</code> or <code>/dmca</code>
+        </div>
+
+      </div>
+      <div id="panel-ru" class="lang-panel" lang="ru" hidden>
+
+        <span class="legal-badge">Международные условия использования</span>
+        <h1>Условия использования (Terms of Service)</h1>
+        <p class="legal-date">Редакция от 20 декабря 2026 г. &bull; Оператор: Вячеслав Чернышов (независимый разработчик, Республика Казахстан)</p>
+
+        <p>Настоящие Условия регулируют использование Telegram-бота <strong>ToolBox</strong> (<code>@ToolBoxMultiBot</code>) и сопутствующего веб-сайта (<code>viacheslavchernyshov.github.io/toolbox/</code>). Запуская бота (<code>/start</code>), отправляя ссылки, команды или файлы либо пользуясь сайтом, вы принимаете настоящие Условия и <a href="privacy.html?lang=ru">Политику конфиденциальности</a>.</p>
+
+        <h2>1. Статус сервиса и отсутствие аффилированности</h2>
+        <p>1.1. <strong>Нейтральный технический инструмент:</strong> ToolBox работает исключительно как автоматизированная утилита (<em>user-agent</em>), выполняющая загрузку, конвертацию, сжатие, ИИ-транскрибацию и утилитарные действия строго по вашей прямой команде.</p>
+        <p>1.2. <strong>100% бесплатный функционал:</strong> Все функции бота бесплатны и безлимитны — без платных тарифов, подписок и обязательных подписок на каналы. Инфраструктура поддерживается добровольными пожертвованиями (<a href="donations.html?lang=ru">Положение о донатах</a>) и явно помеченными партнёрскими ссылками (Раздел 5).</p>
+        <p>1.3. <strong>Не хранилище и не каталог:</strong> Сервис не размещает публичных медиа-архивов, каталогов контента и не занимается распространением произведений.</p>
+        <p>1.4. <strong>Отсутствие связи с брендами:</strong> ToolBox является независимым проектом и <strong>не связан, не одобрен и не спонсируется</strong> Telegram, YouTube, Google, TikTok, ByteDance, Instagram, Meta, VK, X, OpenAI или Groq. Все товарные знаки принадлежат их правообладателям.</p>
+
+        <h2>2. Возрастные ограничения</h2>
+        <p>Для использования Сервиса вам должно быть не менее <strong>13 лет</strong> (или <strong>16 лет</strong> в странах ЕЭЗ/Великобритании, где это требуется законом о защите данных, либо иной возраст цифрового согласия в вашей стране). Несовершеннолетние подтверждают наличие согласия родителей или законных представителей.</p>
+
+        <h2>3. Гарантии пользователя и запрещённые действия</h2>
+        <p>3.1. Отправляя ссылку или файл, вы гарантируете, что обладаете правами, разрешением правообладателя, действуете по свободной лицензии (Creative Commons / Public Domain) либо строго в рамках законных исключений в вашей юрисдикции, а также соблюдаете законы своей страны и правила исходных платформ.</p>
+        <p>3.2. Категорически <strong>запрещается</strong>:</p>
+        <ul>
+          <li>Нарушать авторские, смежные, патентные, личные и иные права третьих лиц;</li>
+          <li><strong>Обходить любые средства DRM, пейволлы, авторизацию, геоблокировки и иные технические меры защиты</strong> (в любых целях — как коммерческих, так и личных);</li>
+          <li>Обрабатывать незаконный контент (CSAM, материалы без согласия, терроризм, разжигание ненависти, вредоносное ПО);</li>
+          <li>Незаконно обрабатывать персональные данные третьих лиц или перегружать/атаковать инфраструктуру бота.</li>
+        </ul>
+        <p>3.3. Полную ответственность за выбор контента и его дальнейшее использование несёт Пользователь.</p>
+
+        <h2>4. Временная обработка, облачные ссылки и ИИ-дисклеймер</h2>
+        <p>4.1. <strong>Временная обработка:</strong> Рабочие файлы удаляются после выдачи; точные сроки хранения всех категорий данных приведены в <a href="privacy.html?lang=ru">Политике конфиденциальности</a>.</p>
+        <p>4.2. <strong>Сторонние API:</strong> В зависимости от команды используются внешние сервисы (Telegram Bot API, Groq Cloud Whisper API, Litterbox, Pixeldrain, <code>tikwm.com</code>, <code>clck.ru</code>, <code>tinyurl.com</code>, GitHub Pages и исходные медиа-хосты) по их собственным правилам.</p>
+        <p>4.3. <strong>Облачные ссылки (&gt;50 МБ):</strong> Результаты свыше лимита Telegram 50 МБ загружаются во временное облако (Litterbox &le;1 ГБ / 72 ч; Pixeldrain &le;20 ГБ). Доступ к файлу имеет любой, у кого есть ссылка. <strong>Не отправляйте конфиденциальные файлы тяжелее 50 МБ.</strong></p>
+        <p>4.4. <strong>Дисклеймер по ИИ-транскрибации:</strong> Расшифровка Whisper AI носит вероятностный характер и может содержать ошибки. Не используйте её без проверки для юридических, медицинских или финансовых решений.</p>
+
+        <h2>5. Раскрытие партнёрских (аффилиатных) ссылок</h2>
+        <p>5.1. В подписях результатов могут отображаться явно помеченные <strong>партнёрские ссылки</strong> (<code>Партнёр</code> / <code>Partner</code>). Оператор может получать реферальное вознаграждение при вашей регистрации на сайте партнёра.</p>
+        <p>5.2. <strong>Не является финансовой рекомендацией:</strong> Партнёрские ссылки носят исключительно информационный характер, не являются инвестиционным или финансовым советом и не гарантируют доход, бонусы или выплаты третьих лиц.</p>
+        <p>5.3. <strong>Ограничения по юрисдикциям:</strong> Предложения сторонних сервисов с цифровыми наградами или распределением трафика не адресованы резидентам юрисдикций, где их продвижение ограничено законом (включая правила продвижения криптоактивов в Великобритании и ЕЭЗ). Оценивайте законность участия в своей стране самостоятельно.</p>
+
+        <h2>6. Добровольные пожертвования</h2>
+        <p>Донаты через <code>/donate</code> (Telegram Stars) добровольны, не дают привилегий и не дают налогового вычета. Подробнее — в <a href="donations.html?lang=ru">Положении о пожертвованиях</a>.</p>
+
+        <h2>7. Отказ от гарантий, ограничение ответственности и возмещение убытков</h2>
+        <p>7.1. <strong>«КАК ЕСТЬ»:</strong> СЕРВИС ПРЕДОСТАВЛЯЕТСЯ «КАК ЕСТЬ» («AS IS») И «ПО МЕРЕ ДОСТУПНОСТИ» БЕЗ КАКИХ-ЛИБО ГАРАНТИЙ.</p>
+        <p>7.2. <strong>Ограничение ответственности:</strong> В максимальной степени, допускаемой законом, Оператор не отвечает за косвенные, случайные или штрафные убытки и потерю данных; совокупная ответственность ограничена большей из сумм: 0 USD или объём добровольных донатов пользователя за последние 12 месяцев. Ничто в Условиях не исключает ответственность за умысел, грубую небрежность, мошенничество и императивные права потребителей (включая ЕЭЗ/Великобританию).</p>
+        <p>7.3. <strong>Возмещение убытков (Indemnification):</strong> В пределах, допускаемых законом, Пользователь обязуется возместить Оператору убытки и разумные судебные расходы по претензиям третьих лиц, вызванным нарушением Пользователем настоящих Условий или прав третьих лиц.</p>
+
+        <h2>8. Применение мер, изменения, делимость и применимое право</h2>
+        <p>8.1. Оператор вправе изменять или прекращать функции, блокировать URL/домены по <a href="dmca.html?lang=ru">Политике DMCA</a> и постоянно блокировать нарушителей (включая повторных нарушителей).</p>
+        <p>8.2. Недействительность отдельного пункта не влечёт недействительности остальных. Оператор не отвечает за форс-мажор и сбои сторонних API.</p>
+        <p>8.3. Применяется право <strong>Республики Казахстан</strong> без ущерба для обязательных норм защиты прав потребителей и персональных данных страны проживания Пользователя.</p>
+        <div class="contact-box">
+          <strong>Оператор и контакты:</strong> Вячеслав Чернышов (независимый разработчик, Республика Казахстан)<br>
+          Email: <code>chernyshov.viacheslav [at] gmail.com</code> <small>(замените <code>[at]</code> на <code>@</code>)</small> &bull; В боте: <code>/support</code> или <code>/dmca</code>
+        </div>
+
+      </div>
     </article>
   </main>
 
   <footer class="linear-footer">
     <div class="container footer-inner-linear">
-      <div>© 2026 ToolboxBot. Лицензия MIT.</div>
+      <div>&copy; 2026 ToolBox (@ToolBoxMultiBot). Independent Software Service &middot; Republic of Kazakhstan.</div>
       <ul class="footer-nav-linear">
         <li><a href="terms.html">Terms</a></li>
         <li><a href="privacy.html">Privacy</a></li>
         <li><a href="dmca.html">DMCA</a></li>
         <li><a href="donations.html">Donations</a></li>
-        <li><a href="https://t.me/ToolBoxMultiBot">Telegram</a></li>
+        <li><a href="https://t.me/ToolBoxMultiBot" target="_blank" rel="noopener noreferrer">Telegram Bot</a></li>
       </ul>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var panelEn = document.getElementById("panel-en");
+      var panelRu = document.getElementById("panel-ru");
+      var btnEn = document.getElementById("btn-lang-en");
+      var btnRu = document.getElementById("btn-lang-ru");
+
+      function setLang(lang) {
+        var isRu = lang === "ru";
+        panelEn.hidden = isRu;
+        panelRu.hidden = !isRu;
+        btnEn.classList.toggle("active", !isRu);
+        btnRu.classList.toggle("active", isRu);
+        document.documentElement.lang = isRu ? "ru" : "en";
+      }
+
+      btnEn.addEventListener("click", function () { setLang("en"); });
+      btnRu.addEventListener("click", function () { setLang("ru"); });
+
+      var initial = "en";
+      try {
+        var q = new URLSearchParams(window.location.search).get("lang");
+        if (q === "ru" || q === "en") {
+          initial = q;
+        } else {
+          var saved = localStorage.getItem("toolbox_lang");
+          if (saved === "ru") initial = "ru";
+          else if (!saved && (navigator.language || "").toLowerCase().startsWith("ru")) initial = "ru";
+        }
+      } catch (_) {}
+      setLang(initial);
+    })();
+  </script>
 </body>
 </html>
