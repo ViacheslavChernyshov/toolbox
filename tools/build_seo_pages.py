@@ -15,7 +15,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 WEB_ROOT = SCRIPT_DIR.parent
 sys.path.insert(0, str(SCRIPT_DIR))
 
-from seo_content import BASE_URL, BOT_USERNAME, LANGS, PAGES, SLUGS, UI  # noqa: E402
+from seo_content import BASE_URL, BOT_USERNAME, LANGS, PAGES, RTL_LANGS, SLUGS, UI  # noqa: E402
 
 HOMEPAGE_HREFLANGS = ("ru", "en", "uk", "de", "es", "it", "pt", "id", "vi", "fa")
 
@@ -70,7 +70,7 @@ p { color: #d1d5db; margin: 0 0 1rem; }
   background: var(--surface); border: 1px solid var(--border);
   border-radius: var(--radius); padding: 1.25rem 1.35rem; margin: 1.25rem 0;
 }
-ol, ul { margin: 0.4rem 0 0; padding-left: 1.35rem; color: #d1d5db; }
+ol, ul { margin: 0.4rem 0 0; padding-inline-start: 1.35rem; color: #d1d5db; }
 li { margin-bottom: 0.45rem; }
 .faq-item { border-top: 1px solid var(--border); padding: 0.95rem 0; }
 .faq-item:first-child { border-top: 0; padding-top: 0; }
@@ -150,9 +150,10 @@ def render_page(lang: str, slug: str, code: str) -> str:
 
     og_image = f"{BASE_URL}/assets/og-image.png"
     json_ld = json.dumps(faq_schema, ensure_ascii=False, indent=2)
+    text_dir = "rtl" if lang in RTL_LANGS else "ltr"
 
     return f"""<!DOCTYPE html>
-<html lang="{lang}" dir="ltr">
+<html lang="{lang}" dir="{text_dir}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">

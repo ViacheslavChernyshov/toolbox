@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تبدیل فرمت صدا در تلگرام (MP3, WAV, OGG) | ToolBox</title>
+  <meta name="description" content="فایل‌های صوتی و صدای ویدیوها را به MP3، OGG، WAV یا FLAC مستقیم در تلگرام تبدیل کنید. رایگان، سریع و نامحدود.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#08090a">
+  <link rel="canonical" href="https://viacheslavchernyshov.github.io/toolbox/fa/audio-converter/">
+  <link rel="alternate" hreflang="en" href="https://viacheslavchernyshov.github.io/toolbox/en/audio-converter/">
+  <link rel="alternate" hreflang="ru" href="https://viacheslavchernyshov.github.io/toolbox/ru/audio-converter/">
+  <link rel="alternate" hreflang="es" href="https://viacheslavchernyshov.github.io/toolbox/es/audio-converter/">
+  <link rel="alternate" hreflang="pt" href="https://viacheslavchernyshov.github.io/toolbox/pt/audio-converter/">
+  <link rel="alternate" hreflang="fa" href="https://viacheslavchernyshov.github.io/toolbox/fa/audio-converter/">
+  <link rel="alternate" hreflang="ar" href="https://viacheslavchernyshov.github.io/toolbox/ar/audio-converter/">
+  <link rel="alternate" hreflang="x-default" href="https://viacheslavchernyshov.github.io/toolbox/en/audio-converter/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://viacheslavchernyshov.github.io/toolbox/fa/audio-converter/">
+  <meta property="og:title" content="تبدیل فرمت صدا در تلگرام (MP3, WAV, OGG) | ToolBox">
+  <meta property="og:description" content="فایل‌های صوتی و صدای ویدیوها را به MP3، OGG، WAV یا FLAC مستقیم در تلگرام تبدیل کنید. رایگان، سریع و نامحدود.">
+  <meta property="og:image" content="https://viacheslavchernyshov.github.io/toolbox/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="تبدیل فرمت صدا در تلگرام (MP3, WAV, OGG) | ToolBox">
+  <meta name="twitter:description" content="فایل‌های صوتی و صدای ویدیوها را به MP3، OGG، WAV یا FLAC مستقیم در تلگرام تبدیل کنید. رایگان، سریع و نامحدود.">
+  <meta name="twitter:image" content="https://viacheslavchernyshov.github.io/toolbox/assets/og-image.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "می‌توان ویس تلگرام را به MP3 تبدیل کرد؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "بله، ویس را برای @ToolBoxMultiBot فوروارد کرده و MP3 را انتخاب کنید."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "آیا فرمت‌های بدون افت کیفیت FLAC و WAV دارد؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "بله، در کنار MP3 و OGG پشتیبانی می‌شوند."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "استخراج صدا از ویدیو ممکن است؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "بله، ویدیو تا ۲۰ مگابایت یا لینک پشتیبانی‌شده بفرستید و استخراج صدا را بزنید."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "آیا استفاده مکرر رایگان است؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "بله، ۱۰۰٪ رایگان و بدون محدودیت تعداد تبدیل."
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+:root {
+  --bg: #08090a;
+  --surface: #111317;
+  --surface-2: #171a21;
+  --border: rgba(255, 255, 255, 0.1);
+  --text: #f3f4f6;
+  --muted: #9ca3af;
+  --accent: #6366f1;
+  --accent-hover: #7c7ff6;
+  --radius: 14px;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  background: radial-gradient(circle at 20% 0%, rgba(99, 102, 241, 0.14), transparent 45%), var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+}
+a { color: #a5b4fc; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+header {
+  display: flex; flex-wrap: wrap; gap: 0.75rem;
+  justify-content: space-between; align-items: center;
+  padding-bottom: 1.25rem; border-bottom: 1px solid var(--border);
+  margin-bottom: 2.25rem;
+}
+.brand { font-weight: 700; font-size: 1.05rem; color: var(--text); display: inline-flex; gap: 0.45rem; align-items: center; }
+.lang-switch { font-size: 0.9rem; color: var(--muted); display: flex; gap: 0.55rem; align-items: center; flex-wrap: wrap; }
+.lang-switch a.active { color: var(--text); font-weight: 700; text-decoration: underline; }
+h1 { font-size: clamp(1.9rem, 4vw, 2.65rem); line-height: 1.18; margin: 0 0 1rem; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 2.25rem 0 0.85rem; }
+p { color: #d1d5db; margin: 0 0 1rem; }
+.cta-box {
+  margin: 1.75rem 0 2rem; padding: 1.35rem;
+  background: var(--surface); border: 1px solid rgba(99, 102, 241, 0.4);
+  border-radius: var(--radius);
+}
+.cta-btn {
+  display: inline-block; background: var(--accent); color: #fff;
+  font-weight: 600; padding: 0.9rem 1.6rem; border-radius: 10px;
+  font-size: 1.02rem; transition: background 0.15s ease;
+}
+.cta-btn:hover { background: var(--accent-hover); text-decoration: none; }
+.cta-note { margin: 0.75rem 0 0; font-size: 0.9rem; color: var(--muted); }
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.25rem 1.35rem; margin: 1.25rem 0;
+}
+ol, ul { margin: 0.4rem 0 0; padding-inline-start: 1.35rem; color: #d1d5db; }
+li { margin-bottom: 0.45rem; }
+.faq-item { border-top: 1px solid var(--border); padding: 0.95rem 0; }
+.faq-item:first-child { border-top: 0; padding-top: 0; }
+.faq-q { font-weight: 600; color: var(--text); margin-bottom: 0.35rem; }
+.faq-a { margin: 0; color: #d1d5db; }
+.related { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.7rem; margin-top: 0.8rem; }
+.related a {
+  display: block; padding: 0.75rem 0.95rem; background: var(--surface-2);
+  border: 1px solid var(--border); border-radius: 10px; color: var(--text); font-size: 0.95rem;
+}
+.related a:hover { border-color: var(--accent); text-decoration: none; }
+.notice { font-size: 0.92rem; color: var(--muted); }
+footer {
+  margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--border);
+  display: flex; flex-wrap: wrap; gap: 0.8rem 1.4rem; font-size: 0.9rem; color: var(--muted);
+}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="../../">ToolBox &middot; @ToolBoxMultiBot</a>
+      <nav class="lang-switch" aria-label="Languages">
+        <span>زبان:</span>
+        <a href="../../en/audio-converter/">EN</a> <a href="../../ru/audio-converter/">RU</a> <a href="../../es/audio-converter/">ES</a> <a href="../../pt/audio-converter/">PT</a> <a href="../../fa/audio-converter/" class="active">FA</a> <a href="../../ar/audio-converter/">AR</a>
+      </nav>
+    </header>
+    <main>
+      <h1>مبدل همه‌کاره فرمت صوتی در تلگرام</h1>
+      <p>ویس‌ها با فرمت OGG هستند، ضبط‌ها WAV و موسیقی‌ها FLAC؛ اما بیشتر دستگاه‌ها MP3 می‌خواهند. فایل را به ToolBox بفرستید و با یک لمس فرمت آن را تغییر دهید.</p>
+    <p>همین ربات صدای ویدیوها را استخراج کرده و فرمت ویدیو را بین MP4، MKV، AVI و WebM نیز تبدیل می‌کند — همه با FFmpeg بدون نیاز به برنامه جانبی.</p>
+      <div class="cta-box">
+        <a class="cta-btn" href="https://t.me/ToolBoxMultiBot?start=w_seo_convert_fa" target="_blank" rel="noopener noreferrer">تبدیل فرمت صدا در تلگرام</a>
+        <p class="cta-note">۱۰۰٪ رایگان و نامحدود، بدون اشتراک اجباری و بدون طرح پولی. با حمایت داوطلبانه Telegram Stars و لینک‌های همکاری غیرمزاحم.</p>
+      </div>
+      <section class="card">
+        <h2>نحوه کارکرد</h2>
+        <ol>
+          <li>فایل صوتی، ویس یا ویدیو را به @ToolBoxMultiBot بفرستید.</li>
+        <li>گزینه تبدیل صدا (یا استخراج صدا برای ویدیو) را بزنید.</li>
+        <li>فرمت MP3، OGG، WAV یا FLAC را انتخاب کرده و فایل را دریافت کنید.</li>
+        </ol>
+      </section>
+      <section class="card">
+        <h2>امکانات کلیدی</h2>
+        <ul>
+          <li>تبدیل بین فرمت‌های MP3، OGG، WAV و FLAC</li>
+        <li>استخراج مستقیم صدا از فایل ویدیو یا لینک</li>
+        <li>تبدیل فرمت ویدیو بین MP4، MKV، AVI و WebM</li>
+        <li>ابزارهای سریع اضافه: ساخت QR، کوتاه‌سازی لینک و هش MD5/SHA-256</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>محدودیت‌های واقعی و حریم خصوصی</h2>
+        <p>رابط رسمی تلگرام فایل‌های ورودی تا ۲۰ مگابایت را می‌پذیرد. خروجی‌های تا ۵۰ مگابایت مستقیم در چت ارسال می‌شوند و فایل‌های بزرگ‌تر با لینک موقت ابری (Litterbox تا ۱ گیگابایت / ۷۲ ساعت، Pixeldrain تا ۲۰ گیگابایت) تحویل داده می‌شوند. فایل‌های موقت پس از پردازش حذف می‌شوند.</p>
+        <p class="notice">لطفاً فقط محتوایی را دانلود یا تبدیل کنید که مالک آن هستید یا مجوز استفاده دارید. <a href="../../terms.html">شرایط استفاده</a>.</p>
+      </section>
+      <section>
+        <h2>پرسش‌های متداول</h2>
+        <div class="card">
+          <div class="faq-item"><div class="faq-q">می‌توان ویس تلگرام را به MP3 تبدیل کرد؟</div><p class="faq-a">بله، ویس را برای @ToolBoxMultiBot فوروارد کرده و MP3 را انتخاب کنید.</p></div>
+      <div class="faq-item"><div class="faq-q">آیا فرمت‌های بدون افت کیفیت FLAC و WAV دارد؟</div><p class="faq-a">بله، در کنار MP3 و OGG پشتیبانی می‌شوند.</p></div>
+      <div class="faq-item"><div class="faq-q">استخراج صدا از ویدیو ممکن است؟</div><p class="faq-a">بله، ویدیو تا ۲۰ مگابایت یا لینک پشتیبانی‌شده بفرستید و استخراج صدا را بزنید.</p></div>
+      <div class="faq-item"><div class="faq-q">آیا استفاده مکرر رایگان است؟</div><p class="faq-a">بله، ۱۰۰٪ رایگان و بدون محدودیت تعداد تبدیل.</p></div>
+        </div>
+      </section>
+      <section>
+        <h2>سایر ابزارهای رایگان ToolBox</h2>
+        <div class="related">
+          <a href="../tiktok-downloader-no-watermark/">دانلود تیک‌تاک بدون واترمارک</a>
+      <a href="../youtube-to-mp3/">تبدیل یوتیوب به MP3</a>
+      <a href="../instagram-reels-downloader/">دانلود ریلز اینستاگرام</a>
+      <a href="../voice-to-text/">تبدیل ویس به متن</a>
+      <a href="../video-compressor/">فشرده‌سازی ویدیو</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a href="../../">بازگشت به صفحه اصلی ToolBox</a>
+      <a href="../../terms.html">Terms</a>
+      <a href="../../privacy.html">Privacy</a>
+      <a href="../../dmca.html">DMCA</a>
+      <a href="../../donations.html">Donations</a>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فشرده‌سازی ویدیو در تلگرام رایگان | ToolBox</title>
+  <meta name="description" content="حجم ویدیوهای MP4، MKV، AVI و WebM را در تلگرام با FFmpeg H.264 (High/Medium/Low) کاهش دهید. رایگان و بدون واترمارک.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#08090a">
+  <link rel="canonical" href="https://viacheslavchernyshov.github.io/toolbox/fa/video-compressor/">
+  <link rel="alternate" hreflang="en" href="https://viacheslavchernyshov.github.io/toolbox/en/video-compressor/">
+  <link rel="alternate" hreflang="ru" href="https://viacheslavchernyshov.github.io/toolbox/ru/video-compressor/">
+  <link rel="alternate" hreflang="es" href="https://viacheslavchernyshov.github.io/toolbox/es/video-compressor/">
+  <link rel="alternate" hreflang="pt" href="https://viacheslavchernyshov.github.io/toolbox/pt/video-compressor/">
+  <link rel="alternate" hreflang="fa" href="https://viacheslavchernyshov.github.io/toolbox/fa/video-compressor/">
+  <link rel="alternate" hreflang="ar" href="https://viacheslavchernyshov.github.io/toolbox/ar/video-compressor/">
+  <link rel="alternate" hreflang="x-default" href="https://viacheslavchernyshov.github.io/toolbox/en/video-compressor/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://viacheslavchernyshov.github.io/toolbox/fa/video-compressor/">
+  <meta property="og:title" content="فشرده‌سازی ویدیو در تلگرام رایگان | ToolBox">
+  <meta property="og:description" content="حجم ویدیوهای MP4، MKV، AVI و WebM را در تلگرام با FFmpeg H.264 (High/Medium/Low) کاهش دهید. رایگان و بدون واترمارک.">
+  <meta property="og:image" content="https://viacheslavchernyshov.github.io/toolbox/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="فشرده‌سازی ویدیو در تلگرام رایگان | ToolBox">
+  <meta name="twitter:description" content="حجم ویدیوهای MP4، MKV، AVI و WebM را در تلگرام با FFmpeg H.264 (High/Medium/Low) کاهش دهید. رایگان و بدون واترمارک.">
+  <meta name="twitter:image" content="https://viacheslavchernyshov.github.io/toolbox/assets/og-image.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "کدام سطح فشرده‌سازی مناسب‌تر است؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "High برای وضوح بیشتر، Medium برای تعادل حجم و کیفیت، و Low برای کمترین حجم."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "آیا روی ویدیو واترمارک می‌گذارد؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "هرگز؛ فقط جریان ویدیو بازکدگذاری می‌شود."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "حداکثر حجم آپلود چقدر است؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "محدودیت ورودی Bot API تلگرام ۲۰ مگابایت است؛ ویدیوهای دریافتی از لینک نیز قابل فشرده‌سازی هستند."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "فرمت‌های MKV و WebM پشتیبانی می‌شوند؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "بله، FFmpeg ورودی‌های MP4، MKV، AVI و WebM را به MP4/H.264 تبدیل می‌کند."
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+:root {
+  --bg: #08090a;
+  --surface: #111317;
+  --surface-2: #171a21;
+  --border: rgba(255, 255, 255, 0.1);
+  --text: #f3f4f6;
+  --muted: #9ca3af;
+  --accent: #6366f1;
+  --accent-hover: #7c7ff6;
+  --radius: 14px;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  background: radial-gradient(circle at 20% 0%, rgba(99, 102, 241, 0.14), transparent 45%), var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+}
+a { color: #a5b4fc; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+header {
+  display: flex; flex-wrap: wrap; gap: 0.75rem;
+  justify-content: space-between; align-items: center;
+  padding-bottom: 1.25rem; border-bottom: 1px solid var(--border);
+  margin-bottom: 2.25rem;
+}
+.brand { font-weight: 700; font-size: 1.05rem; color: var(--text); display: inline-flex; gap: 0.45rem; align-items: center; }
+.lang-switch { font-size: 0.9rem; color: var(--muted); display: flex; gap: 0.55rem; align-items: center; flex-wrap: wrap; }
+.lang-switch a.active { color: var(--text); font-weight: 700; text-decoration: underline; }
+h1 { font-size: clamp(1.9rem, 4vw, 2.65rem); line-height: 1.18; margin: 0 0 1rem; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 2.25rem 0 0.85rem; }
+p { color: #d1d5db; margin: 0 0 1rem; }
+.cta-box {
+  margin: 1.75rem 0 2rem; padding: 1.35rem;
+  background: var(--surface); border: 1px solid rgba(99, 102, 241, 0.4);
+  border-radius: var(--radius);
+}
+.cta-btn {
+  display: inline-block; background: var(--accent); color: #fff;
+  font-weight: 600; padding: 0.9rem 1.6rem; border-radius: 10px;
+  font-size: 1.02rem; transition: background 0.15s ease;
+}
+.cta-btn:hover { background: var(--accent-hover); text-decoration: none; }
+.cta-note { margin: 0.75rem 0 0; font-size: 0.9rem; color: var(--muted); }
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.25rem 1.35rem; margin: 1.25rem 0;
+}
+ol, ul { margin: 0.4rem 0 0; padding-inline-start: 1.35rem; color: #d1d5db; }
+li { margin-bottom: 0.45rem; }
+.faq-item { border-top: 1px solid var(--border); padding: 0.95rem 0; }
+.faq-item:first-child { border-top: 0; padding-top: 0; }
+.faq-q { font-weight: 600; color: var(--text); margin-bottom: 0.35rem; }
+.faq-a { margin: 0; color: #d1d5db; }
+.related { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.7rem; margin-top: 0.8rem; }
+.related a {
+  display: block; padding: 0.75rem 0.95rem; background: var(--surface-2);
+  border: 1px solid var(--border); border-radius: 10px; color: var(--text); font-size: 0.95rem;
+}
+.related a:hover { border-color: var(--accent); text-decoration: none; }
+.notice { font-size: 0.92rem; color: var(--muted); }
+footer {
+  margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--border);
+  display: flex; flex-wrap: wrap; gap: 0.8rem 1.4rem; font-size: 0.9rem; color: var(--muted);
+}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="../../">ToolBox &middot; @ToolBoxMultiBot</a>
+      <nav class="lang-switch" aria-label="Languages">
+        <span>زبان:</span>
+        <a href="../../en/video-compressor/">EN</a> <a href="../../ru/video-compressor/">RU</a> <a href="../../es/video-compressor/">ES</a> <a href="../../pt/video-compressor/">PT</a> <a href="../../fa/video-compressor/" class="active">FA</a> <a href="../../ar/video-compressor/">AR</a>
+      </nav>
+    </header>
+    <main>
+      <h1>فشرده‌سازی هوشمند ویدیو در تلگرام</h1>
+      <p>ویدیوهای موبایل و ضبط صفحه اغلب حجم بالایی دارند و ارسال آن‌ها سخت است. فایل ویدیو (تا ۲۰ مگابایت مستقیم در تلگرام) را برای ToolBox بفرستید تا با کدگذاری تک‌مرحله‌ای FFmpeg H.264 CRF سبک شود.</p>
+    <p>سه سطح High، Medium و Low برای تنظیم دقیق تعادل کیفیت و حجم در دسترس است و هیچ واترمارکی به خروجی اضافه نمی‌شود.</p>
+      <div class="cta-box">
+        <a class="cta-btn" href="https://t.me/ToolBoxMultiBot?start=w_seo_compress_fa" target="_blank" rel="noopener noreferrer">کاهش حجم ویدیو در تلگرام</a>
+        <p class="cta-note">۱۰۰٪ رایگان و نامحدود، بدون اشتراک اجباری و بدون طرح پولی. با حمایت داوطلبانه Telegram Stars و لینک‌های همکاری غیرمزاحم.</p>
+      </div>
+      <section class="card">
+        <h2>نحوه کارکرد</h2>
+        <ol>
+          <li>فایل ویدیو (تا ۲۰ مگابایت) یا لینک ویدیو را برای @ToolBoxMultiBot بفرستید.</li>
+        <li>دکمه فشرده‌سازی را زده و سطح High، Medium یا Low را انتخاب کنید.</li>
+        <li>ویدیوی کم‌حجم H.264 را مستقیم در چت دریافت کنید.</li>
+        </ol>
+      </section>
+      <section class="card">
+        <h2>امکانات کلیدی</h2>
+        <ul>
+          <li>سه پروفایل H.264 CRF: کیفیت بالا، متوسط و کم‌حجم</li>
+        <li>پردازش با FFmpeg و نمایش پیشرفت در تلگرام</li>
+        <li>بدون افزودن لوگو یا واترمارک به ویدیو</li>
+        <li>پشتیبانی از تغییر اندازه و فشرده‌سازی تصاویر</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>محدودیت‌های واقعی و حریم خصوصی</h2>
+        <p>رابط رسمی تلگرام فایل‌های ورودی تا ۲۰ مگابایت را می‌پذیرد. خروجی‌های تا ۵۰ مگابایت مستقیم در چت ارسال می‌شوند و فایل‌های بزرگ‌تر با لینک موقت ابری (Litterbox تا ۱ گیگابایت / ۷۲ ساعت، Pixeldrain تا ۲۰ گیگابایت) تحویل داده می‌شوند. فایل‌های موقت پس از پردازش حذف می‌شوند.</p>
+        <p class="notice">لطفاً فقط محتوایی را دانلود یا تبدیل کنید که مالک آن هستید یا مجوز استفاده دارید. <a href="../../terms.html">شرایط استفاده</a>.</p>
+      </section>
+      <section>
+        <h2>پرسش‌های متداول</h2>
+        <div class="card">
+          <div class="faq-item"><div class="faq-q">کدام سطح فشرده‌سازی مناسب‌تر است؟</div><p class="faq-a">High برای وضوح بیشتر، Medium برای تعادل حجم و کیفیت، و Low برای کمترین حجم.</p></div>
+      <div class="faq-item"><div class="faq-q">آیا روی ویدیو واترمارک می‌گذارد؟</div><p class="faq-a">هرگز؛ فقط جریان ویدیو بازکدگذاری می‌شود.</p></div>
+      <div class="faq-item"><div class="faq-q">حداکثر حجم آپلود چقدر است؟</div><p class="faq-a">محدودیت ورودی Bot API تلگرام ۲۰ مگابایت است؛ ویدیوهای دریافتی از لینک نیز قابل فشرده‌سازی هستند.</p></div>
+      <div class="faq-item"><div class="faq-q">فرمت‌های MKV و WebM پشتیبانی می‌شوند؟</div><p class="faq-a">بله، FFmpeg ورودی‌های MP4، MKV، AVI و WebM را به MP4/H.264 تبدیل می‌کند.</p></div>
+        </div>
+      </section>
+      <section>
+        <h2>سایر ابزارهای رایگان ToolBox</h2>
+        <div class="related">
+          <a href="../tiktok-downloader-no-watermark/">دانلود تیک‌تاک بدون واترمارک</a>
+      <a href="../youtube-to-mp3/">تبدیل یوتیوب به MP3</a>
+      <a href="../instagram-reels-downloader/">دانلود ریلز اینستاگرام</a>
+      <a href="../voice-to-text/">تبدیل ویس به متن</a>
+      <a href="../audio-converter/">تبدیل فرمت صوتی</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a href="../../">بازگشت به صفحه اصلی ToolBox</a>
+      <a href="../../terms.html">Terms</a>
+      <a href="../../privacy.html">Privacy</a>
+      <a href="../../dmca.html">DMCA</a>
+      <a href="../../donations.html">Donations</a>
+    </footer>
+  </div>
+</body>
+</html>
