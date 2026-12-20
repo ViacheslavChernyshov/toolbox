@@ -18,9 +18,9 @@ window.TOOLBOX_LOCALES.en = {
     badge: "Telegram Media & AI Automation Assistant",
     headline_p1: "One bot to download, transcribe,",
     headline_highlight: "convert, and compress media.",
-    subheadline: "Send any link, video, voice note, or document to @ToolBoxMultiBot. The bot automatically detects the format and offers precise actions inside Telegram with zero ads, captchas, or sketchy websites.",
+    subheadline: "Send any link, video, voice note, or photo to @ToolBoxMultiBot. The bot detects the format and offers precise actions inside Telegram — free, unlimited, no paid tiers, no forced subscriptions.",
     trust_badge1: "⚡ 0s Instant Start",
-    trust_badge2: "🛡️ Zero Ads & Spam",
+    trust_badge2: "🛡️ No Paywalls or Gates",
     trust_badge3: "🔒 100% Private",
     trust_badge4: "🌐 1,700+ Platforms",
     cta_primary: "Launch in Telegram Free 🚀",
@@ -28,7 +28,7 @@ window.TOOLBOX_LOCALES.en = {
     workflow_title: "End-to-End Content Pipeline in Telegram",
     step1_num: "Step 01",
     step1_title: "Input Data",
-    step1_desc: "URL from 1,700+ sites, raw video, voice note, photo carousel, or document.",
+    step1_desc: "URL from 1,700+ sites, video file, voice note, or photo carousel.",
     step2_num: "Step 02",
     step2_title: "Intelligent Detection",
     step2_desc: "Bot analyzes payload signature and returns contextual inline action buttons.",
@@ -77,7 +77,7 @@ window.TOOLBOX_LOCALES.en = {
   bento: {
     badge: "TECHNICAL ARSENAL",
     title: "Complete Media Toolkit for Telegram",
-    desc: "Every capability is engineered on proven industrial open-source foundations: yt-dlp, FFmpeg, Groq Whisper, and Pillow.",
+    desc: "Every capability is engineered on proven media engines: yt-dlp, FFmpeg, Groq Whisper, and Pillow.",
     c1_title: "Universal Media Extractor",
     c1_desc: "Download video and audio streams from YouTube, TikTok, Instagram, Twitter/X, VK, Pinterest, SoundCloud, and 1,700+ platforms in pristine original quality.",
     c1_spec1: "Max Resolution",
@@ -96,8 +96,8 @@ window.TOOLBOX_LOCALES.en = {
     c3_desc: "Extract all high-resolution photos from TikTok and Instagram multi-slide posts, isolate background soundtracks, or compile into single video slideshows.",
     c4_title: "3-Preset Smart Compression",
     c4_desc: "Smart FFmpeg H.264, audio, and image compression across three presets (High, Medium, Low) for comfortable Telegram delivery.",
-    c5_title: "Format Matrix & PDF Studio",
-    c5_desc: "Convert between MP4, MKV, AVI, WebM; MP3, WAV, OGG, FLAC; resize images, extract text, and convert photos or docs into PDF.",
+    c5_title: "Format Matrix & Image Tools",
+    c5_desc: "Convert between MP4, MKV, AVI, WebM; MP3, WAV, OGG, FLAC; resize and optimize images directly in chat.",
     c6_title: "20GB Cloud Storage Vault & Utils",
     c6_desc: "Automated direct cloud uploads for output files over 50MB to Litterbox (1GB) and Pixeldrain (20GB), instant QR generator, and MD5/SHA-256 checksums."
   },
@@ -116,8 +116,8 @@ window.TOOLBOX_LOCALES.en = {
     tab_url: "Links & Social",
     tab_video: "Video Files",
     tab_audio: "Voice & Audio",
-    tab_photo: "Photos & PDF",
-    tab_doc: "Docs & Archives",
+    tab_photo: "Photos & Images",
+    tab_doc: "Utilities & Hashes",
     th_input: "Input Content Type",
     th_action: "Bot Action Trigger",
     th_engine: "Engine",
@@ -152,10 +152,10 @@ window.TOOLBOX_LOCALES.en = {
     donate_price: "Voluntary ⭐️",
     donate_desc: "Voluntary contribution to server infrastructure & hosting",
     donate_f1: "Cover dedicated high-performance CPU/GPU nodes",
-    donate_f2: "Support open-source development and new features",
+    donate_f2: "Support ongoing development and new features",
     donate_f3: "Civil donation contract (RK Civil Code Art. 506)",
     donate_f4: "No quid pro quo or commercial counter-obligations",
-    donate_f5: "Supports 10 languages & ongoing updates",
+    donate_f5: "24 UI languages & ongoing updates",
     donate_cta: "Support with Donation (/donate) ☕"
   },
   faq: {
@@ -182,8 +182,8 @@ window.TOOLBOX_LOCALES.en = {
   },
   footer: {
     rights: "© 2026 ToolboxBot. Professional Media Toolkit for Telegram.",
-    license: "MIT License. Open Source.",
-    github: "GitHub",
+    license: "Free service. No paid tiers.",
+    github: "Website",
     bot: "Telegram Bot"
   }
 };

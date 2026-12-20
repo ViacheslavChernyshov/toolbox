@@ -18,9 +18,9 @@ window.TOOLBOX_LOCALES.vi = {
     "badge": "Trợ Lý Đa Phương Tiện & Tự Động Hóa AI Cho Telegram",
     "headline_p1": "Một bot duy nhất để tải xuống, chuyển văn bản,",
     "headline_highlight": "chuyển đổi và nén tệp tin.",
-    "subheadline": "Gửi bất kỳ liên kết, video, tin nhắn thoại hoặc tài liệu nào tới @ToolBoxMultiBot. Bot sẽ tự động nhận diện định dạng và cung cấp các thao tác chuẩn xác ngay trong Telegram mà không có quảng cáo.",
+    "subheadline": "Gửi bất kỳ liên kết, video, tin nhắn thoại hoặc ảnh nào tới @ToolBoxMultiBot. Bot tự động nhận diện định dạng — miễn phí, không giới hạn, không gói trả phí hay ép đăng ký kênh.",
     "trust_badge1": "⚡ Khởi chạy 0 giây",
-    "trust_badge2": "🛡️ Không quảng cáo & spam",
+    "trust_badge2": "🛡️ Không Gói Trả Phí",
     "trust_badge3": "🔒 Bảo mật 100%",
     "trust_badge4": "🌐 1.700+ nền tảng",
     "cta_primary": "Bắt Đầu Trên Telegram Miễn Phí",
@@ -28,7 +28,7 @@ window.TOOLBOX_LOCALES.vi = {
     "workflow_title": "Quy Trình Xử Lý Đa Phương Tiện Khép Kín",
     "step1_num": "Bước 01",
     "step1_title": "Đầu Vào",
-    "step1_desc": "Liên kết từ 1700+ trang web, tệp video, tin nhắn thoại, ảnh hoặc tài liệu PDF.",
+    "step1_desc": "Liên kết từ 1700+ trang web, tệp video, tin nhắn thoại hoặc ảnh.",
     "step2_num": "Bước 02",
     "step2_title": "Nhận Diện Tự Động",
     "step2_desc": "Bot phân tích định dạng và hiển thị bàn phím hành động theo ngữ cảnh.",
@@ -77,7 +77,7 @@ window.TOOLBOX_LOCALES.vi = {
   "bento": {
     "badge": "KHO CÔNG CỤ KỸ THUẬT",
     "title": "Bộ Công Cụ Đa Phương Tiện Toàn Diện",
-    "desc": "Xây dựng trên nền tảng mã nguồn mở chuẩn công nghiệp: yt-dlp, FFmpeg, Groq Whisper và Pillow.",
+    "desc": "Xây dựng trên nền tảng xử lý media đáng tin cậy: yt-dlp, FFmpeg, Groq Whisper và Pillow.",
     "c1_title": "Trình Tải Xuống Đa Năng",
     "c1_desc": "Tải video và âm thanh từ YouTube, TikTok, Instagram, Twitter/X, VK, Pinterest, SoundCloud và hơn 1700 trang web với chất lượng gốc.",
     "c1_spec1": "Độ Phân Giải Tối Đa",
@@ -96,8 +96,8 @@ window.TOOLBOX_LOCALES.vi = {
     "c3_desc": "Tách các bài đăng nhiều ảnh thành từng ảnh đơn lẻ độ nét cao, tải riêng bản nhạc nền hoặc ghép thành video trình chiếu.",
     "c4_title": "Nén Thông Minh 3 Mức Độ",
     "c4_desc": "Nén tối ưu cho video (H.264), âm thanh và ảnh với 3 cấu hình (High, Medium, Low) giúp gửi dễ dàng qua Telegram.",
-    "c5_title": "Chuyển Đổi Định Dạng & Ghép PDF",
-    "c5_desc": "Chuyển đổi giữa MP4, MKV, AVI, WebM; MP3, WAV, OGG, FLAC; đổi kích thước ảnh, trích xuất văn bản và chuyển ảnh/tài liệu sang PDF.",
+    "c5_title": "Chuyển Đổi Định Dạng & Ảnh",
+    "c5_desc": "Chuyển đổi giữa MP4, MKV, AVI, WebM; MP3, WAV, OGG, FLAC; đổi kích thước và tối ưu ảnh ngay trong chat.",
     "c6_title": "Lưu Trữ Đám Mây 20GB & Tiện Ích",
     "c6_desc": "Tự động tải lên máy chủ Litterbox/Pixeldrain với tệp đầu ra lớn hơn 50MB, tạo mã QR tức thì và tính mã băm MD5/SHA-256."
   },
@@ -116,8 +116,8 @@ window.TOOLBOX_LOCALES.vi = {
     "tab_url": "Liên Kết & Mạng Xã Hội",
     "tab_video": "Tệp Video",
     "tab_audio": "Giọng Nói & Âm Thanh",
-    "tab_photo": "Ảnh & PDF",
-    "tab_doc": "Tài Liệu & Nén ZIP",
+    "tab_photo": "Ảnh & Hình Ảnh",
+    "tab_doc": "Tiện Ích & Hash",
     "th_input": "Định Dạng Đầu Vào",
     "th_action": "Nút Thao Tác Của Bot",
     "th_engine": "Công Cụ Xử Lý",
@@ -152,10 +152,10 @@ window.TOOLBOX_LOCALES.vi = {
     "donate_price": "Tự nguyện ⭐️",
     "donate_desc": "Đóng góp tự nguyện duy trì máy chủ & hạ tầng",
     "donate_f1": "Chi phí máy chủ CPU/GPU hiệu năng cao",
-    "donate_f2": "Phát triển mã nguồn mở & tính năng mới",
+    "donate_f2": "Phát triển liên tục & tính năng mới",
     "donate_f3": "Hợp đồng tặng cho (Điều 506 Bộ luật Dân sự RK)",
     "donate_f4": "Không kèm nghĩa vụ thương mại đối ứng",
-    "donate_f5": "Hỗ trợ 10 ngôn ngữ & cập nhật liên tục",
+    "donate_f5": "24 ngôn ngữ giao diện & cập nhật liên tục",
     "donate_cta": "Ủng hộ dự án (/donate) ☕"
   },
   "faq": {
@@ -182,8 +182,8 @@ window.TOOLBOX_LOCALES.vi = {
   },
   "footer": {
     "rights": "© 2026 ToolboxBot. Trợ lý tự động hóa phương tiện chuyên nghiệp cho Telegram.",
-    "license": "Giấy phép MIT. Mã nguồn mở.",
-    "github": "GitHub",
+    "license": "Dịch vụ miễn phí. Không gói trả phí.",
+    "github": "Trang web",
     "bot": "Bot Telegram"
   }
 };

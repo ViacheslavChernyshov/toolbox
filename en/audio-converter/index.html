@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audio Converter Bot (MP3, WAV, OGG, FLAC) | ToolBox</title>
+  <meta name="description" content="Convert audio files and extract soundtracks into MP3, OGG, WAV, or FLAC right inside Telegram. Free, fast, and unlimited.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#08090a">
+  <link rel="canonical" href="https://viacheslavchernyshov.github.io/toolbox/en/audio-converter/">
+  <link rel="alternate" hreflang="en" href="https://viacheslavchernyshov.github.io/toolbox/en/audio-converter/">
+  <link rel="alternate" hreflang="ru" href="https://viacheslavchernyshov.github.io/toolbox/ru/audio-converter/">
+  <link rel="alternate" hreflang="es" href="https://viacheslavchernyshov.github.io/toolbox/es/audio-converter/">
+  <link rel="alternate" hreflang="pt" href="https://viacheslavchernyshov.github.io/toolbox/pt/audio-converter/">
+  <link rel="alternate" hreflang="x-default" href="https://viacheslavchernyshov.github.io/toolbox/en/audio-converter/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://viacheslavchernyshov.github.io/toolbox/en/audio-converter/">
+  <meta property="og:title" content="Audio Converter Bot (MP3, WAV, OGG, FLAC) | ToolBox">
+  <meta property="og:description" content="Convert audio files and extract soundtracks into MP3, OGG, WAV, or FLAC right inside Telegram. Free, fast, and unlimited.">
+  <meta property="og:image" content="https://viacheslavchernyshov.github.io/toolbox/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Audio Converter Bot (MP3, WAV, OGG, FLAC) | ToolBox">
+  <meta name="twitter:description" content="Convert audio files and extract soundtracks into MP3, OGG, WAV, or FLAC right inside Telegram. Free, fast, and unlimited.">
+  <meta name="twitter:image" content="https://viacheslavchernyshov.github.io/toolbox/assets/og-image.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I turn a Telegram voice message into an MP3?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Forward the voice message to @ToolBoxMultiBot and choose MP3 conversion from the inline buttons."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it support lossless FLAC and WAV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Both FLAC and WAV are supported for conversion alongside MP3 and OGG."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I extract audio from a video file?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Send a video (up to 20 MB) or a supported video URL and tap Extract Audio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the converter free for repeated use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, completely free and unlimited with no paid tiers or forced subscriptions."
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+:root {
+  --bg: #08090a;
+  --surface: #111317;
+  --surface-2: #171a21;
+  --border: rgba(255, 255, 255, 0.1);
+  --text: #f3f4f6;
+  --muted: #9ca3af;
+  --accent: #6366f1;
+  --accent-hover: #7c7ff6;
+  --radius: 14px;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  background: radial-gradient(circle at 20% 0%, rgba(99, 102, 241, 0.14), transparent 45%), var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+}
+a { color: #a5b4fc; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+header {
+  display: flex; flex-wrap: wrap; gap: 0.75rem;
+  justify-content: space-between; align-items: center;
+  padding-bottom: 1.25rem; border-bottom: 1px solid var(--border);
+  margin-bottom: 2.25rem;
+}
+.brand { font-weight: 700; font-size: 1.05rem; color: var(--text); display: inline-flex; gap: 0.45rem; align-items: center; }
+.lang-switch { font-size: 0.9rem; color: var(--muted); display: flex; gap: 0.55rem; align-items: center; flex-wrap: wrap; }
+.lang-switch a.active { color: var(--text); font-weight: 700; text-decoration: underline; }
+h1 { font-size: clamp(1.9rem, 4vw, 2.65rem); line-height: 1.18; margin: 0 0 1rem; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 2.25rem 0 0.85rem; }
+p { color: #d1d5db; margin: 0 0 1rem; }
+.cta-box {
+  margin: 1.75rem 0 2rem; padding: 1.35rem;
+  background: var(--surface); border: 1px solid rgba(99, 102, 241, 0.4);
+  border-radius: var(--radius);
+}
+.cta-btn {
+  display: inline-block; background: var(--accent); color: #fff;
+  font-weight: 600; padding: 0.9rem 1.6rem; border-radius: 10px;
+  font-size: 1.02rem; transition: background 0.15s ease;
+}
+.cta-btn:hover { background: var(--accent-hover); text-decoration: none; }
+.cta-note { margin: 0.75rem 0 0; font-size: 0.9rem; color: var(--muted); }
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.25rem 1.35rem; margin: 1.25rem 0;
+}
+ol, ul { margin: 0.4rem 0 0; padding-left: 1.35rem; color: #d1d5db; }
+li { margin-bottom: 0.45rem; }
+.faq-item { border-top: 1px solid var(--border); padding: 0.95rem 0; }
+.faq-item:first-child { border-top: 0; padding-top: 0; }
+.faq-q { font-weight: 600; color: var(--text); margin-bottom: 0.35rem; }
+.faq-a { margin: 0; color: #d1d5db; }
+.related { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.7rem; margin-top: 0.8rem; }
+.related a {
+  display: block; padding: 0.75rem 0.95rem; background: var(--surface-2);
+  border: 1px solid var(--border); border-radius: 10px; color: var(--text); font-size: 0.95rem;
+}
+.related a:hover { border-color: var(--accent); text-decoration: none; }
+.notice { font-size: 0.92rem; color: var(--muted); }
+footer {
+  margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--border);
+  display: flex; flex-wrap: wrap; gap: 0.8rem 1.4rem; font-size: 0.9rem; color: var(--muted);
+}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="../../">ToolBox &middot; @ToolBoxMultiBot</a>
+      <nav class="lang-switch" aria-label="Languages">
+        <span>Language:</span>
+        <a href="../../en/audio-converter/" class="active">EN</a> <a href="../../ru/audio-converter/">RU</a> <a href="../../es/audio-converter/">ES</a> <a href="../../pt/audio-converter/">PT</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Universal Audio Converter in Telegram</h1>
+      <p>Voice notes arrive in OGG, recordings come as WAV, music libraries use FLAC, and older players insist on MP3. Instead of hunting for an online converter every time, drop the audio file into ToolBox and pick your target format in one tap.</p>
+    <p>The same workflow extracts audio straight from video files or supported URLs, and handles video container conversion between MP4, MKV, AVI, and WebM as well. Everything is processed via FFmpeg with zero extra apps.</p>
+      <div class="cta-box">
+        <a class="cta-btn" href="https://t.me/ToolBoxMultiBot?start=w_seo_convert_en" target="_blank" rel="noopener noreferrer">Convert Audio in Telegram</a>
+        <p class="cta-note">100% free, unlimited, no paid tiers, no forced channel subscriptions. Supported by voluntary Telegram Stars donations and unobtrusive partner links.</p>
+      </div>
+      <section class="card">
+        <h2>How It Works</h2>
+        <ol>
+          <li>Send or forward an audio file, voice note, or video to @ToolBoxMultiBot.</li>
+        <li>Choose Convert Audio (or Extract Audio for videos).</li>
+        <li>Tap MP3, OGG, WAV, or FLAC to receive the converted file.</li>
+        </ol>
+      </section>
+      <section class="card">
+        <h2>Key Capabilities</h2>
+        <ul>
+          <li>Convert between MP3, OGG, WAV, and FLAC formats</li>
+        <li>Extract audio tracks directly from video files or links</li>
+        <li>Bonus video container conversion: MP4, MKV, AVI, WebM</li>
+        <li>Quick utilities included: QR codes, URL shortener, MD5/SHA-256</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>Honest Limits &amp; Privacy</h2>
+        <p>Telegram Bot API accepts incoming files up to 20 MB. Outputs up to 50 MB are sent straight to your chat; larger results are delivered via temporary cloud links (Litterbox up to 1 GB / 72h, Pixeldrain up to 20 GB). Temporary working files are deleted after processing.</p>
+        <p class="notice">Please download or convert only content you own or have permission to use. <a href="../../terms.html">Terms of Use</a>.</p>
+      </section>
+      <section>
+        <h2>Frequently Asked Questions</h2>
+        <div class="card">
+          <div class="faq-item"><div class="faq-q">Can I turn a Telegram voice message into an MP3?</div><p class="faq-a">Yes. Forward the voice message to @ToolBoxMultiBot and choose MP3 conversion from the inline buttons.</p></div>
+      <div class="faq-item"><div class="faq-q">Does it support lossless FLAC and WAV?</div><p class="faq-a">Yes. Both FLAC and WAV are supported for conversion alongside MP3 and OGG.</p></div>
+      <div class="faq-item"><div class="faq-q">Can I extract audio from a video file?</div><p class="faq-a">Yes. Send a video (up to 20 MB) or a supported video URL and tap Extract Audio.</p></div>
+      <div class="faq-item"><div class="faq-q">Is the converter free for repeated use?</div><p class="faq-a">Yes, completely free and unlimited with no paid tiers or forced subscriptions.</p></div>
+        </div>
+      </section>
+      <section>
+        <h2>More Free Tools in ToolBox</h2>
+        <div class="related">
+          <a href="../tiktok-downloader-no-watermark/">TikTok Downloader</a>
+      <a href="../youtube-to-mp3/">YouTube to MP3</a>
+      <a href="../instagram-reels-downloader/">Instagram Reels</a>
+      <a href="../voice-to-text/">Voice to Text</a>
+      <a href="../video-compressor/">Video Compressor</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a href="../../">Back to ToolBox Overview</a>
+      <a href="../../terms.html">Terms</a>
+      <a href="../../privacy.html">Privacy</a>
+      <a href="../../dmca.html">DMCA</a>
+      <a href="../../donations.html">Donations</a>
+    </footer>
+  </div>
+</body>
+</html>

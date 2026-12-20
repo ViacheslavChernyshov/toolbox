@@ -18,9 +18,9 @@ window.TOOLBOX_LOCALES.de = {
     "badge": "Telegram Medienassistent & KI-Automatisierung",
     "headline_p1": "Ein Bot zum Herunterladen, Transkribieren,",
     "headline_highlight": "Konvertieren und Komprimieren.",
-    "subheadline": "Senden Sie einen Link, ein Video, eine Sprachnachricht oder ein Dokument an @ToolBoxMultiBot. Der Bot erkennt das Format automatisch und bietet Aktionen direkt in Telegram ohne Werbung.",
+    "subheadline": "Senden Sie einen Link, ein Video, eine Sprachnachricht oder ein Foto an @ToolBoxMultiBot. Der Bot erkennt das Format automatisch — kostenlos, ohne Limits, ohne Bezahlstufen und ohne Pflicht-Abos.",
     "trust_badge1": "⚡ 0 Sek. Sofortstart",
-    "trust_badge2": "🛡️ Keine Werbung & Spam",
+    "trust_badge2": "🛡️ Keine Abos & Paywalls",
     "trust_badge3": "🔒 100% Privat",
     "trust_badge4": "🌐 1.700+ Plattformen",
     "cta_primary": "Kostenlos in Telegram starten",
@@ -28,7 +28,7 @@ window.TOOLBOX_LOCALES.de = {
     "workflow_title": "End-to-End Medien-Pipeline im Bot",
     "step1_num": "Schritt 01",
     "step1_title": "Eingabedaten",
-    "step1_desc": "URL von 1.700+ Seiten, Videodatei, Sprachnachricht, Fotos oder PDF.",
+    "step1_desc": "URL von 1.700+ Seiten, Videodatei, Sprachnachricht oder Fotos.",
     "step2_num": "Schritt 02",
     "step2_title": "Intelligente Erkennung",
     "step2_desc": "Der Bot analysiert die Signatur und liefert passende Inline-Aktionstasten.",
@@ -77,7 +77,7 @@ window.TOOLBOX_LOCALES.de = {
   "bento": {
     "badge": "TECHNISCHES ARSENAL",
     "title": "Vollständiges Medien-Toolkit für Telegram",
-    "desc": "Basiert auf industriell erprobten Open-Source-Engines: yt-dlp, FFmpeg, Groq Whisper und Pillow.",
+    "desc": "Basiert auf bewährten Medien-Engines: yt-dlp, FFmpeg, Groq Whisper und Pillow.",
     "c1_title": "Universeller Medien-Downloader",
     "c1_desc": "Videos und Audios von YouTube, TikTok, Instagram, Twitter/X, VK, Pinterest, SoundCloud und 1.700+ Seiten in Originalqualität.",
     "c1_spec1": "Auflösung",
@@ -96,8 +96,8 @@ window.TOOLBOX_LOCALES.de = {
     "c3_desc": "Fotokarussells in Einzelbilder in voller Auflösung zerlegen, Soundtrack extrahieren oder in Videos zusammenfügen.",
     "c4_title": "Intelligente 3-Stufen-Kompression",
     "c4_desc": "Optimierte Kompression für Videos (H.264), Audio und Bilder mit drei Voreinstellungen (High, Medium, Low) für den bequemen Telegram-Versand.",
-    "c5_title": "Format-Konverter & PDF Studio",
-    "c5_desc": "Konvertierung zwischen MP4, MKV, AVI, WebM; MP3, WAV, OGG, FLAC; Bildgrößen anpassen, Text extrahieren und Fotos/Dokumente in PDF umwandeln.",
+    "c5_title": "Format- & Bild-Konverter",
+    "c5_desc": "Konvertierung zwischen MP4, MKV, AVI, WebM; MP3, WAV, OGG, FLAC; Bildgrößen anpassen und optimieren direkt im Chat.",
     "c6_title": "20 GB Cloud-Speicher & Dienstprogramme",
     "c6_desc": "Automatischer Upload für Ausgabedateien über 50 MB auf Litterbox/Pixeldrain, QR-Code-Generator und MD5/SHA-256-Prüfsummen."
   },
@@ -116,8 +116,8 @@ window.TOOLBOX_LOCALES.de = {
     "tab_url": "Links & Soziale Medien",
     "tab_video": "Videodateien",
     "tab_audio": "Sprache & Audio",
-    "tab_photo": "Fotos & PDF",
-    "tab_doc": "Dokumente & Archive",
+    "tab_photo": "Fotos & Bilder",
+    "tab_doc": "Tools & Hashes",
     "th_input": "Eingehender Inhaltstyp",
     "th_action": "Bot-Aktionstaste",
     "th_engine": "Verarbeitungsmodul",
@@ -152,10 +152,10 @@ window.TOOLBOX_LOCALES.de = {
     "donate_price": "Freiwillig ⭐️",
     "donate_desc": "Freiwilliger Beitrag für Serverinfrastruktur & Hosting",
     "donate_f1": "Finanzierung leistungsstarker CPU/GPU-Server",
-    "donate_f2": "Entwicklung von Open-Source & neuen Features",
+    "donate_f2": "Weiterentwicklung & neue Funktionen",
     "donate_f3": "Schenkungsvertrag (Art. 506 ZGB RK)",
     "donate_f4": "Keinerlei Gegenleistungspflichten",
-    "donate_f5": "Unterstützung für 10 Sprachen & laufende Updates",
+    "donate_f5": "24 Oberflächensprachen & laufende Updates",
     "donate_cta": "Mit Spende unterstützen (/donate) ☕"
   },
   "faq": {
@@ -182,8 +182,8 @@ window.TOOLBOX_LOCALES.de = {
   },
   "footer": {
     "rights": "© 2026 ToolboxBot. Professioneller Medienassistent für Telegram.",
-    "license": "MIT-Lizenz. Open Source.",
-    "github": "GitHub",
+    "license": "Kostenloser Dienst. Keine Bezahlstufen.",
+    "github": "Website",
     "bot": "Telegram-Bot"
   }
 };

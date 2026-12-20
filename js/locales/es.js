@@ -18,9 +18,9 @@ window.TOOLBOX_LOCALES.es = {
     "badge": "Asistente Multimedia y Automatización IA en Telegram",
     "headline_p1": "Un solo bot para descargar, transcribir,",
     "headline_highlight": "convertir y comprimir archivos.",
-    "subheadline": "Envía cualquier enlace, video, nota de voz o documento a @ToolBoxMultiBot. El bot detectará el formato y ofrecerá acciones precisas en Telegram sin anuncios ni sitios web externos.",
+    "subheadline": "Envía cualquier enlace, video, nota de voz o foto a @ToolBoxMultiBot. El bot detecta el formato y ofrece acciones precisas en Telegram — gratis, sin límites, sin planes de pago ni suscripciones obligatorias.",
     "trust_badge1": "⚡ Inicio en 0 s",
-    "trust_badge2": "🛡️ Cero anuncios y spam",
+    "trust_badge2": "🛡️ Sin pagos ni muros",
     "trust_badge3": "🔒 100% Privado",
     "trust_badge4": "🌐 1.700+ plataformas",
     "cta_primary": "Iniciar en Telegram Gratis",
@@ -28,7 +28,7 @@ window.TOOLBOX_LOCALES.es = {
     "workflow_title": "Flujo de Procesamiento en el Bot",
     "step1_num": "Paso 01",
     "step1_title": "Datos de Entrada",
-    "step1_desc": "Enlace de 1700+ sitios, archivo de video, nota de voz, fotos o documento PDF.",
+    "step1_desc": "Enlace de 1700+ sitios, archivo de video, nota de voz o fotos.",
     "step2_num": "Paso 02",
     "step2_title": "Detección Inteligente",
     "step2_desc": "El bot analiza la firma y muestra un teclado contextual con acciones exactas.",
@@ -96,8 +96,8 @@ window.TOOLBOX_LOCALES.es = {
     "c3_desc": "Separa publicaciones con múltiples fotos en imágenes individuales en máxima resolución, extrae la pista de audio o genera un video diapositiva.",
     "c4_title": "Compresión Inteligente de 3 Niveles",
     "c4_desc": "Compresión optimizada para video (H.264), audio e imágenes con 3 perfiles (High, Medium, Low) para enviar fácilmente por Telegram.",
-    "c5_title": "Conversor de Formatos y Estudio PDF",
-    "c5_desc": "Conversión entre MP4, MKV, AVI, WebM; MP3, WAV, OGG, FLAC; redimensionado de imágenes, extracción de texto y conversión a PDF.",
+    "c5_title": "Conversor de Formatos e Imágenes",
+    "c5_desc": "Conversión entre MP4, MKV, AVI, WebM; MP3, WAV, OGG, FLAC; redimensionado y optimización de imágenes en el chat.",
     "c6_title": "Bóveda en la Nube de 20GB y Utilidades",
     "c6_desc": "Carga automática para archivos resultantes de más de 50 MB a servidores Litterbox/Pixeldrain, generador de códigos QR y hashes MD5/SHA-256."
   },
@@ -116,8 +116,8 @@ window.TOOLBOX_LOCALES.es = {
     "tab_url": "Enlaces y Redes",
     "tab_video": "Archivos de Video",
     "tab_audio": "Voz y Audio",
-    "tab_photo": "Fotos y PDF",
-    "tab_doc": "Documentos y Archivos",
+    "tab_photo": "Fotos e Imágenes",
+    "tab_doc": "Utilidades y Hashes",
     "th_input": "Tipo de Entrada",
     "th_action": "Botón de Acción",
     "th_engine": "Motor de Procesamiento",
@@ -152,10 +152,10 @@ window.TOOLBOX_LOCALES.es = {
     "donate_price": "Voluntario ⭐️",
     "donate_desc": "Contribución voluntaria para servidores y alojamiento",
     "donate_f1": "Pago de servidores CPU/GPU de alto rendimiento",
-    "donate_f2": "Desarrollo de código abierto y nuevas funciones",
+    "donate_f2": "Desarrollo continuo y nuevas funciones",
     "donate_f3": "Contrato de donación (Art. 506 CC RK)",
     "donate_f4": "Sin contraprestaciones comerciales obligatorias",
-    "donate_f5": "Soporte de 10 idiomas y mejoras continuas",
+    "donate_f5": "24 idiomas de interfaz y mejoras continuas",
     "donate_cta": "Apoyar con donación (/donate) ☕"
   },
   "faq": {
@@ -182,8 +182,8 @@ window.TOOLBOX_LOCALES.es = {
   },
   "footer": {
     "rights": "© 2026 ToolboxBot. Asistente multimedia profesional para Telegram.",
-    "license": "Licencia MIT. Código abierto.",
-    "github": "GitHub",
+    "license": "Servicio gratuito. Sin planes de pago.",
+    "github": "Sitio web",
     "bot": "Bot de Telegram"
   }
 };

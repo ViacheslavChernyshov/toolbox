@@ -27,7 +27,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://viacheslavchernyshov.github.io/toolbox/">
   <meta property="og:title" content="Toolbox — Скачивание 8K, Whisper AI и сжатие медиа в Telegram">
-  <meta property="og:description" content="Один бот для 1700+ сервисов: чистый TikTok без водяных знаков, YouTube 4K, Reels, Whisper AI транскрибация и сжатие до 85% без рекламы и вирусов.">
+  <meta property="og:description" content="Один бот для 1700+ сервисов: чистый TikTok без водяных знаков, YouTube 4K, Reels, Whisper AI транскрибация и сжатие до 85% — бесплатно и без лимитов.">
   <meta property="og:site_name" content="ToolboxBot">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:locale:alternate" content="en_US">
@@ -51,19 +51,21 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
-        "name": "Toolbox Bot",
+        "name": "ToolBox",
         "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Telegram (iOS, Android, Windows, macOS, Linux, Web)",
-        "url": "https://t.me/ToolBoxMultiBot",
-        "offers": [
-          {
-            "@type": "Offer",
-            "name": "100% Free & Open Utility",
-            "price": "0",
-            "priceCurrency": "USD",
-            "description": "Complete free access to 4K/8K downloads, Whisper AI transcription, conversion, and compression for everyone"
-          }
-        ]
+        "operatingSystem": "Telegram",
+        "url": "https://viacheslavchernyshov.github.io/toolbox/",
+        "sameAs": [
+          "https://t.me/ToolBoxMultiBot"
+        ],
+        "inLanguage": ["ru", "en", "uk", "de", "es", "it", "pt", "id", "vi", "fa", "ar", "uz", "kk", "fr", "tr", "pl", "nl", "ro", "el", "km", "ms", "zh", "he", "hi"],
+        "offers": {
+          "@type": "Offer",
+          "name": "100% Free",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free unlimited access to media downloads, Whisper AI transcription, format conversion, and compression"
+        }
       },
       {
         "@type": "FAQPage",
@@ -192,13 +194,13 @@
       </h1>
 
       <p class="hero-subheadline-linear" data-i18n="hero.subheadline">
-        Отправьте любую ссылку, видео, голосовое сообщение или документ в @ToolBoxMultiBot. Бот мгновенно определит формат и предложит точные действия в Telegram без рекламы, капчи и сомнительных сайтов.
+        Отправьте любую ссылку, видео, голосовое сообщение или фото в @ToolBoxMultiBot. Бот мгновенно определит формат и предложит точные действия в Telegram — бесплатно, без лимитов, капчи и обязательных подписок.
       </p>
 
       <!-- Trust Badges Row -->
       <div class="hero-trust-badges">
         <div class="trust-badge-pill"><span data-i18n="hero.trust_badge1">⚡ 0 сек запуск</span></div>
-        <div class="trust-badge-pill"><span data-i18n="hero.trust_badge2">🛡️ Без рекламы и спама</span></div>
+        <div class="trust-badge-pill"><span data-i18n="hero.trust_badge2">🛡️ Без тарифов и подписок</span></div>
         <div class="trust-badge-pill"><span data-i18n="hero.trust_badge3">🔒 100% конфиденциально</span></div>
         <div class="trust-badge-pill"><span data-i18n="hero.trust_badge4">🌐 1700+ сервисов</span></div>
       </div>
@@ -313,7 +315,7 @@
             <div class="workflow-step-num" data-i18n="hero.step1_num">Шаг 01</div>
             <div class="workflow-card-title" data-i18n="hero.step1_title">Входные данные</div>
             <p class="workflow-item-list" data-i18n="hero.step1_desc">
-              Ссылка из 1700+ сайтов, видеофайл, голосовое сообщение, фото или PDF-документ.
+              Ссылка из 1700+ сайтов, видеофайл, голосовое сообщение или фото.
             </p>
           </div>
 
@@ -501,16 +503,16 @@
           </div>
         </div>
 
-        <!-- Card 5: Media Converter & PDF Studio -->
+        <!-- Card 5: Media Converter & Image Tools -->
         <div class="bento-card">
           <div>
             <div class="bento-top-row">
               <div class="bento-icon-box">🔄</div>
-              <span class="tech-tag">CONVERTER & PDF</span>
+              <span class="tech-tag">CONVERTER &amp; IMAGES</span>
             </div>
-            <h3 class="bento-title" data-i18n="bento.c5_title">Конвертер форматов и PDF Studio</h3>
+            <h3 class="bento-title" data-i18n="bento.c5_title">Конвертер форматов и изображений</h3>
             <p class="bento-desc" data-i18n="bento.c5_desc">
-              Конвертация между MP4, MKV, AVI, WebM; MP3, WAV, OGG, FLAC; ресайз картинок, извлечение текста и преобразование фото и документов в PDF.
+              Конвертация между MP4, MKV, AVI, WebM; MP3, WAV, OGG, FLAC; ресайз и сжатие изображений прямо в чате.
             </p>
           </div>
           <div class="tech-tag" style="width: fit-content;">Any-to-Any Matrix</div>
@@ -565,8 +567,8 @@
           <button class="matrix-tab-btn active" data-tab="url" data-i18n="matrix.tab_url">Ссылки и Соцсети</button>
           <button class="matrix-tab-btn" data-tab="video" data-i18n="matrix.tab_video">Видеофайлы</button>
           <button class="matrix-tab-btn" data-tab="audio" data-i18n="matrix.tab_audio">Голос и Аудио</button>
-          <button class="matrix-tab-btn" data-tab="photo" data-i18n="matrix.tab_photo">Фото и PDF</button>
-          <button class="matrix-tab-btn" data-tab="doc" data-i18n="matrix.tab_doc">Документы и Архивы</button>
+          <button class="matrix-tab-btn" data-tab="photo" data-i18n="matrix.tab_photo">Фото и картинки</button>
+          <button class="matrix-tab-btn" data-tab="doc" data-i18n="matrix.tab_doc">Утилиты и хеши</button>
         </div>
 
         <!-- Tab 1: URL / Links -->
@@ -689,7 +691,7 @@
           </div>
         </div>
 
-        <!-- Tab 4: Photos & PDF -->
+        <!-- Tab 4: Photos & Images -->
         <div class="matrix-content-pane" id="pane-photo">
           <div class="matrix-table-responsive">
             <table class="matrix-table">
@@ -704,15 +706,15 @@
               <tbody>
                 <tr>
                   <td><strong>Изображения (PNG, JPG, WebP)</strong></td>
-                  <td><span class="action-badge">📄 В PDF</span></td>
+                  <td><span class="action-badge">🔄 Конвертировать</span></td>
                   <td><code>Pillow (PIL)</code></td>
-                  <td>Конвертация изображения в PDF-документ</td>
+                  <td>Быстрая конвертация между форматами изображений</td>
                 </tr>
                 <tr>
                   <td><strong>Большая фотография</strong></td>
                   <td><span class="action-badge">📐 Изменить размер</span> <span class="action-badge">🗜 Сжать</span></td>
                   <td><code>image_service</code></td>
-                  <td>Оптимизированное изображение без артефактов</td>
+                  <td>Оптимизированное изображение нужного размера</td>
                 </tr>
                 <tr>
                   <td><strong>Любое фото / картинка</strong></td>
@@ -725,7 +727,7 @@
           </div>
         </div>
 
-        <!-- Tab 5: Documents & Archives -->
+        <!-- Tab 5: Utilities & Hashes -->
         <div class="matrix-content-pane" id="pane-doc">
           <div class="matrix-table-responsive">
             <table class="matrix-table">
@@ -739,22 +741,22 @@
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>DOCX, PDF, TXT</strong></td>
-                  <td><span class="action-badge">📝 Извлечь текст</span></td>
-                  <td><code>document_service</code></td>
-                  <td>Чистый текст файла прямо в чат Telegram</td>
+                  <td><strong>Текст или ссылка</strong></td>
+                  <td><span class="action-badge">📱 QR-код</span></td>
+                  <td><code>qrcode</code></td>
+                  <td>Готовый PNG с QR-кодом прямо в чат</td>
                 </tr>
                 <tr>
-                  <td><strong>Текстовый документ</strong></td>
-                  <td><span class="action-badge">📄 В PDF</span></td>
-                  <td><code>pdf generator</code></td>
-                  <td>Скомпилированный PDF документ</td>
+                  <td><strong>Длинная ссылка</strong></td>
+                  <td><span class="action-badge">🔗 Сократить</span></td>
+                  <td><code>clck.ru / tinyurl</code></td>
+                  <td>Короткая ссылка для удобного обмена</td>
                 </tr>
                 <tr>
-                  <td><strong>Любой тяжелый файл</strong></td>
-                  <td><span class="action-badge">🗜 Сжать (ZIP)</span></td>
-                  <td><code>zipfile stream</code></td>
-                  <td>Компактный ZIP-архив</td>
+                  <td><strong>Текст или файл (до 20 МБ)</strong></td>
+                  <td><span class="action-badge">🔑 MD5 / SHA-256</span></td>
+                  <td><code>hashlib</code></td>
+                  <td>Контрольная сумма (также в inline-режиме)</td>
                 </tr>
               </tbody>
             </table>
@@ -1037,10 +1039,10 @@
           </div>
           <ul class="tier-features-list">
             <li class="tier-feature-item highlight"><span class="tier-check">✓</span> <span data-i18n="tiers.donate_f1">Оплата мощных CPU/GPU серверов</span></li>
-            <li class="tier-feature-item highlight"><span class="tier-check">✓</span> <span data-i18n="tiers.donate_f2">Развитие открытого кода и новых фич</span></li>
+            <li class="tier-feature-item highlight"><span class="tier-check">✓</span> <span data-i18n="tiers.donate_f2">Развитие бота и новых возможностей</span></li>
             <li class="tier-feature-item highlight"><span class="tier-check">✓</span> <span data-i18n="tiers.donate_f3">Договор дарения (ст. 506 ГК РК)</span></li>
             <li class="tier-feature-item highlight"><span class="tier-check">✓</span> <span data-i18n="tiers.donate_f4">Никаких встречных обязательств</span></li>
-            <li class="tier-feature-item highlight"><span class="tier-check">✓</span> <span data-i18n="tiers.donate_f5">Поддержка 10 языков и регулярных обновлений</span></li>
+            <li class="tier-feature-item highlight"><span class="tier-check">✓</span> <span data-i18n="tiers.donate_f5">24 языка интерфейса и регулярные обновления</span></li>
           </ul>
           <a href="https://t.me/ToolBoxMultiBot?start=w_donate" target="_blank" rel="noopener noreferrer" class="btn-linear btn-linear-brand" style="width: 100%;" data-placement="w_donate" data-i18n="tiers.donate_cta">
             Поддержать донатом (/donate) ☕
@@ -1160,13 +1162,35 @@
     </div>
   </section>
 
+  <!-- SEO Guides Links -->
+  <section class="seo-guides-links" aria-label="Tool guides" style="padding: 2rem 0; border-top: 1px solid rgba(255,255,255,0.08);">
+    <div class="container">
+      <div style="display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; align-items: center; justify-content: space-between; font-size: 0.9rem; color: var(--text-dim);">
+        <div style="display: flex; flex-wrap: wrap; gap: 0.65rem 1.15rem; align-items: center;">
+          <strong style="color: var(--text-main, #f7f8f8);">Guides:</strong>
+          <a href="en/tiktok-downloader-no-watermark/" style="color: inherit;">TikTok Downloader</a>
+          <a href="en/youtube-to-mp3/" style="color: inherit;">YouTube to MP3</a>
+          <a href="en/instagram-reels-downloader/" style="color: inherit;">Instagram Reels</a>
+          <a href="en/voice-to-text/" style="color: inherit;">Voice to Text (Whisper)</a>
+          <a href="en/video-compressor/" style="color: inherit;">Video Compressor</a>
+          <a href="en/audio-converter/" style="color: inherit;">Audio Converter</a>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.6rem;">
+          <a href="ru/tiktok-downloader-no-watermark/" style="color: inherit;">RU</a>
+          <a href="es/tiktok-downloader-no-watermark/" style="color: inherit;">ES</a>
+          <a href="pt/tiktok-downloader-no-watermark/" style="color: inherit;">PT</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Linear Footer -->
   <footer class="linear-footer">
     <div class="container footer-inner-linear">
       <div>
         <span data-i18n="footer.rights">© 2026 ToolboxBot. Профессиональный медиа-инструментарий для Telegram.</span>
         <span style="margin-left: 8px; color: var(--text-dim);">•</span>
-        <span style="margin-left: 8px;" data-i18n="footer.license">Лицензия MIT. Открытый исходный код.</span>
+        <span style="margin-left: 8px;" data-i18n="footer.license">Бесплатный сервис. Без платных тарифов.</span>
       </div>
 
       <ul class="footer-nav-linear">
@@ -1174,7 +1198,7 @@
         <li><a href="privacy.html">Конфиденциальность (Privacy)</a></li>
         <li><a href="dmca.html">Правообладателям (DMCA)</a></li>
         <li><a href="donations.html">Донаты (Donations)</a></li>
-        <li><a href="https://github.com/ViacheslavChernyshov/ToolboxBot" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">GitHub</a></li>
+        <li><a href="https://viacheslavchernyshov.github.io/toolbox/" data-i18n="footer.github">Сайт</a></li>
         <li><a href="https://t.me/ToolBoxMultiBot?start=w_footer" target="_blank" rel="noopener noreferrer" data-placement="w_footer" data-i18n="footer.bot">Telegram Бот</a></li>
       </ul>
     </div>

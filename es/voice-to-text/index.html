@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bot de voz a texto Whisper AI en Telegram | ToolBox</title>
+  <meta name="description" content="Transcribe notas de voz y audios en Telegram con Groq Whisper large-v3 en más de 100 idiomas. Gratis y sin límites diarios.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#08090a">
+  <link rel="canonical" href="https://viacheslavchernyshov.github.io/toolbox/es/voice-to-text/">
+  <link rel="alternate" hreflang="en" href="https://viacheslavchernyshov.github.io/toolbox/en/voice-to-text/">
+  <link rel="alternate" hreflang="ru" href="https://viacheslavchernyshov.github.io/toolbox/ru/voice-to-text/">
+  <link rel="alternate" hreflang="es" href="https://viacheslavchernyshov.github.io/toolbox/es/voice-to-text/">
+  <link rel="alternate" hreflang="pt" href="https://viacheslavchernyshov.github.io/toolbox/pt/voice-to-text/">
+  <link rel="alternate" hreflang="x-default" href="https://viacheslavchernyshov.github.io/toolbox/en/voice-to-text/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://viacheslavchernyshov.github.io/toolbox/es/voice-to-text/">
+  <meta property="og:title" content="Bot de voz a texto Whisper AI en Telegram | ToolBox">
+  <meta property="og:description" content="Transcribe notas de voz y audios en Telegram con Groq Whisper large-v3 en más de 100 idiomas. Gratis y sin límites diarios.">
+  <meta property="og:image" content="https://viacheslavchernyshov.github.io/toolbox/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bot de voz a texto Whisper AI en Telegram | ToolBox">
+  <meta name="twitter:description" content="Transcribe notas de voz y audios en Telegram con Groq Whisper large-v3 en más de 100 idiomas. Gratis y sin límites diarios.">
+  <meta name="twitter:image" content="https://viacheslavchernyshov.github.io/toolbox/assets/og-image.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Qué modelo de IA usa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Whisper large-v3 a través de Groq Cloud API."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tiene límite de minutos como sin Premium?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, no existen cuotas diarias ni planes de pago."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuántos idiomas soporta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Más de 100 idiomas de voz y 24 idiomas en la interfaz del bot."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se guardan mis audios?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Los archivos temporales se borran al terminar el procesamiento."
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+:root {
+  --bg: #08090a;
+  --surface: #111317;
+  --surface-2: #171a21;
+  --border: rgba(255, 255, 255, 0.1);
+  --text: #f3f4f6;
+  --muted: #9ca3af;
+  --accent: #6366f1;
+  --accent-hover: #7c7ff6;
+  --radius: 14px;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  background: radial-gradient(circle at 20% 0%, rgba(99, 102, 241, 0.14), transparent 45%), var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+}
+a { color: #a5b4fc; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+header {
+  display: flex; flex-wrap: wrap; gap: 0.75rem;
+  justify-content: space-between; align-items: center;
+  padding-bottom: 1.25rem; border-bottom: 1px solid var(--border);
+  margin-bottom: 2.25rem;
+}
+.brand { font-weight: 700; font-size: 1.05rem; color: var(--text); display: inline-flex; gap: 0.45rem; align-items: center; }
+.lang-switch { font-size: 0.9rem; color: var(--muted); display: flex; gap: 0.55rem; align-items: center; flex-wrap: wrap; }
+.lang-switch a.active { color: var(--text); font-weight: 700; text-decoration: underline; }
+h1 { font-size: clamp(1.9rem, 4vw, 2.65rem); line-height: 1.18; margin: 0 0 1rem; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 2.25rem 0 0.85rem; }
+p { color: #d1d5db; margin: 0 0 1rem; }
+.cta-box {
+  margin: 1.75rem 0 2rem; padding: 1.35rem;
+  background: var(--surface); border: 1px solid rgba(99, 102, 241, 0.4);
+  border-radius: var(--radius);
+}
+.cta-btn {
+  display: inline-block; background: var(--accent); color: #fff;
+  font-weight: 600; padding: 0.9rem 1.6rem; border-radius: 10px;
+  font-size: 1.02rem; transition: background 0.15s ease;
+}
+.cta-btn:hover { background: var(--accent-hover); text-decoration: none; }
+.cta-note { margin: 0.75rem 0 0; font-size: 0.9rem; color: var(--muted); }
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.25rem 1.35rem; margin: 1.25rem 0;
+}
+ol, ul { margin: 0.4rem 0 0; padding-left: 1.35rem; color: #d1d5db; }
+li { margin-bottom: 0.45rem; }
+.faq-item { border-top: 1px solid var(--border); padding: 0.95rem 0; }
+.faq-item:first-child { border-top: 0; padding-top: 0; }
+.faq-q { font-weight: 600; color: var(--text); margin-bottom: 0.35rem; }
+.faq-a { margin: 0; color: #d1d5db; }
+.related { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.7rem; margin-top: 0.8rem; }
+.related a {
+  display: block; padding: 0.75rem 0.95rem; background: var(--surface-2);
+  border: 1px solid var(--border); border-radius: 10px; color: var(--text); font-size: 0.95rem;
+}
+.related a:hover { border-color: var(--accent); text-decoration: none; }
+.notice { font-size: 0.92rem; color: var(--muted); }
+footer {
+  margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--border);
+  display: flex; flex-wrap: wrap; gap: 0.8rem 1.4rem; font-size: 0.9rem; color: var(--muted);
+}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="../../">ToolBox &middot; @ToolBoxMultiBot</a>
+      <nav class="lang-switch" aria-label="Languages">
+        <span>Idioma:</span>
+        <a href="../../en/voice-to-text/">EN</a> <a href="../../ru/voice-to-text/">RU</a> <a href="../../es/voice-to-text/" class="active">ES</a> <a href="../../pt/voice-to-text/">PT</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Voz a texto con Whisper AI en Telegram</h1>
+      <p>Las notas de voz largas son rápidas de grabar y lentas de escuchar. Reenvía cualquier nota de voz, audio o video corto a ToolBox para recibir texto claro con puntuación mediante Whisper large-v3 en Groq Cloud.</p>
+    <p>Reconoce más de 100 idiomas hablados de forma automática e incluye una cola por fragmentos para grabaciones extensas. Ideal para apuntes, entrevistas y equipos de trabajo.</p>
+      <div class="cta-box">
+        <a class="cta-btn" href="https://t.me/ToolBoxMultiBot?start=w_seo_voice_es" target="_blank" rel="noopener noreferrer">Transcribir audio en Telegram</a>
+        <p class="cta-note">100% gratis, sin límites, sin planes de pago ni suscripciones obligatorias. Sostenido con donaciones voluntarias en Telegram Stars y enlaces de afiliados discretos.</p>
+      </div>
+      <section class="card">
+        <h2>Cómo funciona</h2>
+        <ol>
+          <li>Reenvía una nota de voz o archivo de audio (hasta 20 MB) a @ToolBoxMultiBot.</li>
+        <li>Pulsa el botón de transcripción.</li>
+        <li>Recibe el texto formateado con puntuación en el chat.</li>
+        </ol>
+      </section>
+      <section class="card">
+        <h2>Funciones principales</h2>
+        <ul>
+          <li>Whisper large-v3 en Groq Cloud para alta precisión</li>
+        <li>Más de 100 idiomas hablados con detección automática</li>
+        <li>Cola diferida por fragmentos para audios largos</li>
+        <li>Funciona con notas de voz, audio y sonido de videos</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>Límites reales y privacidad</h2>
+        <p>La API oficial de Telegram admite archivos entrantes de hasta 20 MB. Los resultados de hasta 50 MB llegan directo al chat; los archivos más grandes se entregan con enlace temporal (Litterbox hasta 1 GB / 72 h, Pixeldrain hasta 20 GB). Los archivos temporales se eliminan tras procesarlos.</p>
+        <p class="notice">Descarga o convierte únicamente contenido del que seas titular o tengas permiso de uso. <a href="../../terms.html">Términos de uso</a>.</p>
+      </section>
+      <section>
+        <h2>Preguntas frecuentes</h2>
+        <div class="card">
+          <div class="faq-item"><div class="faq-q">¿Qué modelo de IA usa?</div><p class="faq-a">Whisper large-v3 a través de Groq Cloud API.</p></div>
+      <div class="faq-item"><div class="faq-q">¿Tiene límite de minutos como sin Premium?</div><p class="faq-a">No, no existen cuotas diarias ni planes de pago.</p></div>
+      <div class="faq-item"><div class="faq-q">¿Cuántos idiomas soporta?</div><p class="faq-a">Más de 100 idiomas de voz y 24 idiomas en la interfaz del bot.</p></div>
+      <div class="faq-item"><div class="faq-q">¿Se guardan mis audios?</div><p class="faq-a">Los archivos temporales se borran al terminar el procesamiento.</p></div>
+        </div>
+      </section>
+      <section>
+        <h2>Más herramientas gratuitas en ToolBox</h2>
+        <div class="related">
+          <a href="../tiktok-downloader-no-watermark/">TikTok sin marca de agua</a>
+      <a href="../youtube-to-mp3/">YouTube a MP3</a>
+      <a href="../instagram-reels-downloader/">Instagram Reels</a>
+      <a href="../video-compressor/">Comprimir video</a>
+      <a href="../audio-converter/">Conversor de audio</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a href="../../">Volver al inicio de ToolBox</a>
+      <a href="../../terms.html">Terms</a>
+      <a href="../../privacy.html">Privacy</a>
+      <a href="../../dmca.html">DMCA</a>
+      <a href="../../donations.html">Donations</a>
+    </footer>
+  </div>
+</body>
+</html>

@@ -18,9 +18,9 @@ window.TOOLBOX_LOCALES.id = {
     "badge": "Asisten Media & Otomasi AI untuk Telegram",
     "headline_p1": "Satu bot untuk mengunduh, transkripsi,",
     "headline_highlight": "konversi, dan kompresi media.",
-    "subheadline": "Kirim tautan, video, pesan suara, atau dokumen apa pun ke @ToolBoxMultiBot. Bot secara otomatis mendeteksi format dan menyediakan tindakan presisi langsung di Telegram tanpa iklan.",
+    "subheadline": "Kirim tautan, video, pesan suara, atau foto apa pun ke @ToolBoxMultiBot. Bot otomatis mendeteksi format — gratis, tanpa batas, tanpa paket berbayar atau langganan wajib.",
     "trust_badge1": "⚡ Mulai Instan 0 dtk",
-    "trust_badge2": "🛡️ Bebas Iklan & Spam",
+    "trust_badge2": "🛡️ Tanpa Paket Berbayar",
     "trust_badge3": "🔒 100% Privat",
     "trust_badge4": "🌐 1.700+ Platform",
     "cta_primary": "Mulai di Telegram Gratis",
@@ -28,7 +28,7 @@ window.TOOLBOX_LOCALES.id = {
     "workflow_title": "Alur Pemrosesan Media dalam Bot",
     "step1_num": "Langkah 01",
     "step1_title": "Data Masukan",
-    "step1_desc": "Tautan dari 1700+ situs, berkas video, pesan suara, galeri foto, atau PDF.",
+    "step1_desc": "Tautan dari 1700+ situs, berkas video, pesan suara, atau galeri foto.",
     "step2_num": "Langkah 02",
     "step2_title": "Deteksi Cerdas",
     "step2_desc": "Bot menganalisis tanda tangan berkas dan memunculkan tombol tindakan kontekstual.",
@@ -77,7 +77,7 @@ window.TOOLBOX_LOCALES.id = {
   "bento": {
     "badge": "ARSENAL TEKNIS",
     "title": "Alat Media Terlengkap untuk Telegram",
-    "desc": "Dibangun di atas fondasi open-source standar industri: yt-dlp, FFmpeg, Groq Whisper, dan Pillow.",
+    "desc": "Dibangun di atas mesin pemrosesan media yang teruji: yt-dlp, FFmpeg, Groq Whisper, dan Pillow.",
     "c1_title": "Ekstraktor Media Universal",
     "c1_desc": "Unduh aliran video dan audio dari YouTube, TikTok, Instagram, Twitter/X, VK, Pinterest, SoundCloud, dan 1700+ situs dalam kualitas asli.",
     "c1_spec1": "Resolusi Maksimum",
@@ -96,8 +96,8 @@ window.TOOLBOX_LOCALES.id = {
     "c3_desc": "Ekstrak seluruh foto resolusi tinggi dari postingan slide TikTok dan Instagram, unduh musik latar, atau gabungkan ke video.",
     "c4_title": "Kompresi Cerdas 3 Tingkat",
     "c4_desc": "Kompresi optimal untuk video (H.264), audio, dan gambar dengan 3 preset (High, Medium, Low) agar mudah dikirim di Telegram.",
-    "c5_title": "Konverter Format & Studio PDF",
-    "c5_desc": "Konversi antara MP4, MKV, AVI, WebM; MP3, WAV, OGG, FLAC; ubah ukuran gambar, ekstrak teks, serta ubah foto dan dokumen ke PDF.",
+    "c5_title": "Konverter Format & Gambar",
+    "c5_desc": "Konversi antara MP4, MKV, AVI, WebM; MP3, WAV, OGG, FLAC; ubah ukuran dan optimalkan gambar langsung di chat.",
     "c6_title": "Penyimpanan Cloud 20GB & Utilitas",
     "c6_desc": "Unggahan otomatis untuk berkas hasil di atas 50MB ke Litterbox/Pixeldrain, generator kode QR, dan checksum MD5/SHA-256."
   },
@@ -116,8 +116,8 @@ window.TOOLBOX_LOCALES.id = {
     "tab_url": "Tautan & Media Sosial",
     "tab_video": "Berkas Video",
     "tab_audio": "Suara & Audio",
-    "tab_photo": "Foto & PDF",
-    "tab_doc": "Dokumen & Arsip",
+    "tab_photo": "Foto & Gambar",
+    "tab_doc": "Utilitas & Hash",
     "th_input": "Jenis Input Masuk",
     "th_action": "Tombol Aksi Bot",
     "th_engine": "Modul Pemrosesan",
@@ -152,10 +152,10 @@ window.TOOLBOX_LOCALES.id = {
     "donate_price": "Sukarela ⭐️",
     "donate_desc": "Kontribusi sukarela untuk server & hosting",
     "donate_f1": "Biaya server CPU/GPU berkecepatan tinggi",
-    "donate_f2": "Pengembangan open-source dan fitur baru",
+    "donate_f2": "Pengembangan berkelanjutan dan fitur baru",
     "donate_f3": "Perjanjian donasi (Pasal 506 KUH Perdata RK)",
     "donate_f4": "Tanpa kewajiban komersial timbal balik",
-    "donate_f5": "Mendukung 10 bahasa & pembaruan berkelanjutan",
+    "donate_f5": "24 bahasa antarmuka & pembaruan rutin",
     "donate_cta": "Dukung dengan Donasi (/donate) ☕"
   },
   "faq": {
@@ -182,8 +182,8 @@ window.TOOLBOX_LOCALES.id = {
   },
   "footer": {
     "rights": "© 2026 ToolboxBot. Asisten otomasi media profesional untuk Telegram.",
-    "license": "Lisensi MIT. Sumber terbuka.",
-    "github": "GitHub",
+    "license": "Layanan gratis. Tanpa paket berbayar.",
+    "github": "Situs",
     "bot": "Bot Telegram"
   }
 };
